@@ -1,0 +1,136 @@
+{
+  "episodeId": "2026-11-29:protocol:aave-v3",
+  "dateUtc": "2026-11-29",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "aave-v3",
+    "name": "Aave V3",
+    "category": "Lending"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Lending",
+        "Chains: 10+ chains",
+        "TVL rank: top 10"
+      ],
+      "choices": [
+        "Euler V2",
+        "Aave V3",
+        "LayerZero V2",
+        "Lido",
+        "Morpho Blue"
+      ],
+      "answerIndex": 1,
+      "explanation": "Aave V3 is a Lending protocol deployed on 21 chains with $15.2B TVL.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": null,
+        "volatility": 0.17985167551102846
+      },
+      "difficultyScore": 0.46048516755110286
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P2_CROSSCHAIN",
+      "format": "ab",
+      "prompt": "Where does Aave V3 have higher TVL?",
+      "choices": [
+        "Ethereum",
+        "Base"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aave V3 has 97% more TVL on Ethereum ($13.1B) compared to Base ($430M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.9672031210053628,
+        "volatility": 0.17985167551102846
+      },
+      "difficultyScore": 0.19048516755110284
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P20_ATH_DISTANCE",
+      "format": "mc4",
+      "prompt": "How far is Aave V3's current TVL from its all-time high?",
+      "choices": [
+        "<25% below ATH",
+        "25-50% below ATH",
+        "50-75% below ATH",
+        ">75% below ATH"
+      ],
+      "answerIndex": 2,
+      "explanation": "Aave V3 is currently 66% below its all-time high TVL of $45.4B, now at $15.2B.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.34104132372243384,
+        "volatility": 0.17985167551102846
+      },
+      "difficultyScore": 0.34048516755110286
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P33_MULTI_RANKING",
+      "format": "mc4",
+      "prompt": "Rank these Lending protocols from highest to lowest TVL.",
+      "choices": [
+        "Morpho Blue > Hyperliquid Earn > Aave V3",
+        "Aave V3 > Hyperliquid Earn > Morpho Blue",
+        "Aave V3 > Morpho Blue > Hyperliquid Earn",
+        "Morpho Blue > Aave V3 > Hyperliquid Earn"
+      ],
+      "answerIndex": 2,
+      "explanation": "Aave V3's DeFi metrics is based on DefiLlama data as of 2026-11-29.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.38993494275674034,
+        "volatility": 0.17985167551102846
+      },
+      "difficultyScore": 0.38048516755110284
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P6_TVL_TREND",
+      "format": "tf",
+      "prompt": "Aave V3's TVL increased over the past 30 days.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answerIndex": 0,
+      "answerValue": true,
+      "explanation": "Aave V3's TVL trend is based on DefiLlama data as of 2026-11-29.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "tf",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.017411490979172328,
+        "volatility": 0.17985167551102846
+      },
+      "difficultyScore": 0.3795913783760961
+    }
+  ],
+  "generatedAt": "2026-11-29T05:50:59.287Z"
+}
