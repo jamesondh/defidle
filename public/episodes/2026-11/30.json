@@ -1,0 +1,141 @@
+{
+  "episodeId": "2026-11-30:protocol:veda",
+  "dateUtc": "2026-11-30",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "veda",
+    "name": "Veda",
+    "category": "Onchain Capital Allocator"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Onchain Capital Allocator",
+        "Chains: 10+ chains",
+        "TVL spread across chains (no chain >50%)",
+        "TVL: $1B-$5B",
+        "7d change: up 1-10%"
+      ],
+      "choices": [
+        "Concrete",
+        "Spark Liquidity Layer",
+        "JustLend V1",
+        "SparkLend",
+        "Veda"
+      ],
+      "answerIndex": 4,
+      "explanation": "Veda is a Onchain Capital Allocator protocol deployed on 13 chains with $1.5B TVL.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": null,
+        "volatility": 0.1346845956680613
+      },
+      "difficultyScore": 0.4859684595668062
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P2_CROSSCHAIN",
+      "format": "ab",
+      "prompt": "Where does Veda have higher TVL?",
+      "choices": [
+        "Ink",
+        "Ethereum"
+      ],
+      "answerIndex": 0,
+      "explanation": "Veda has 42% more TVL on Ink ($721M) compared to Ethereum ($415M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.42484064521912107,
+        "volatility": 0.1346845956680613
+      },
+      "difficultyScore": 0.21596845956680613
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P5_FEES_REVENUE",
+      "format": "mc4",
+      "prompt": "What percentage of Veda's fees became protocol revenue over the past 7 days?",
+      "choices": [
+        "<10%",
+        "10-30%",
+        "30-60%",
+        ">60%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Veda generated $1M in fees over the past 7 days, with 23% going to protocol revenue.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.29479815901210205,
+        "volatility": 0.1346845956680613
+      },
+      "difficultyScore": 0.3059684595668062
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P4_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Veda hit its all-time high TVL?",
+      "choices": [
+        "Jan 2025",
+        "Sep 2025",
+        "Jul 2025",
+        "Dec 2024",
+        "Oct 2024",
+        "Jun 2025"
+      ],
+      "answerIndex": 1,
+      "explanation": "Veda reached its all-time high TVL of $6.1B in Sep 2025.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.25,
+        "volatility": 0.1346845956680613
+      },
+      "difficultyScore": 0.49596845956680613
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P8_CHAIN_MEMBERSHIP",
+      "format": "mc4",
+      "prompt": "Which of these chains is Veda deployed on?",
+      "choices": [
+        "Ink",
+        "Avalanche",
+        "Polygon",
+        "zkSync Era"
+      ],
+      "answerIndex": 0,
+      "explanation": "Veda is deployed on 13 chains including Berachain, Arbitrum, Base, BOB, Scroll.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.4,
+        "volatility": 0.1346845956680613
+      },
+      "difficultyScore": 0.3059684595668062
+    }
+  ],
+  "generatedAt": "2026-11-30T06:28:16.084Z"
+}
