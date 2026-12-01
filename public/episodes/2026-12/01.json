@@ -1,0 +1,139 @@
+{
+  "episodeId": "2026-12-01:chain:Monad",
+  "dateUtc": "2026-12-01",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Monad",
+    "name": "Monad"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 10",
+        "Native token: MON",
+        "Protocols: 100-200"
+      ],
+      "choices": [
+        "Ink",
+        "Ethereum",
+        "Bitcoin",
+        "Avalanche",
+        "Solana",
+        "Monad"
+      ],
+      "answerIndex": 5,
+      "explanation": "Monad is ranked #10 by TVL with $500M-$1B locked across 167 protocols.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.4675
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C2_CHAIN_COMPARISON",
+      "format": "ab",
+      "prompt": "Which chain has higher TVL: Monad or Polygon?",
+      "choices": [
+        "Polygon",
+        "Monad"
+      ],
+      "answerIndex": 1,
+      "explanation": "Monad has 20.4% more TVL than Polygon ($750M vs $596M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.20445116293178114,
+        "volatility": null
+      },
+      "difficultyScore": 0.2521586044818626
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C4_GROWTH_RANKING",
+      "format": "ab",
+      "prompt": "Which of these chains grew the most in TVL over the past 30 days?",
+      "choices": [
+        "Robinhood Chain",
+        "Hyperliquid L1",
+        "Sui",
+        "Monad"
+      ],
+      "answerIndex": 0,
+      "explanation": "Robinhood Chain had the highest 30-day TVL growth at -7.9%, outpacing Monad (-8.6%), Hyperliquid L1 (-10.7%), Sui (-14.5%).",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.00721671752184784,
+        "volatility": null
+      },
+      "difficultyScore": 0.5488399389737826
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Monad hit its all-time high TVL?",
+      "choices": [
+        "Nov 2025",
+        "Sep 2026",
+        "Feb 2026",
+        "Oct 2026",
+        "May 2026",
+        "Nov 2026"
+      ],
+      "answerIndex": 3,
+      "explanation": "Monad's historical TVL peak is based on DefiLlama data as of 2026-12-01.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.47750000000000004
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C6_TOP_DEX",
+      "format": "mc4",
+      "prompt": "Which DEX is #1 by 24h volume on Monad?",
+      "choices": [
+        "Uniswap V4",
+        "Kuru CLOB",
+        "Hanji Protocol",
+        "Uniswap V3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Uniswap V4 is the top DEX on Monad with $21M in 24h volume, ahead of Kuru CLOB ($5M), Uniswap V3 ($4M), Hanji Protocol ($3M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.7742659218806925,
+        "volatility": null
+      },
+      "difficultyScore": 0.28750000000000003
+    }
+  ],
+  "generatedAt": "2026-12-01T14:31:45.208Z"
+}
