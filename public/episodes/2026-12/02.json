@@ -1,0 +1,138 @@
+{
+  "episodeId": "2026-12-02:protocol:justlend-strx",
+  "dateUtc": "2026-12-02",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "justlend-strx",
+    "name": "JustLend sTRX",
+    "category": "Liquid Staking"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Liquid Staking",
+        "Chains: single-chain",
+        "TVL rank: top 25"
+      ],
+      "choices": [
+        "JustLend sTRX",
+        "Ethena USDe",
+        "Liquid Collective",
+        "SparkLend",
+        "Hyperliquid Bridge"
+      ],
+      "answerIndex": 0,
+      "explanation": "JustLend sTRX is a Liquid Staking protocol deployed on 1 chains with $2.9B TVL.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": null,
+        "volatility": 0.06688443720055597
+      },
+      "difficultyScore": 0.46118844372005563
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P7_CATEGORY",
+      "format": "mc4",
+      "prompt": "What category is JustLend sTRX?",
+      "choices": [
+        "Onchain Voting",
+        "CDP",
+        "SoFi",
+        "Liquid Staking"
+      ],
+      "answerIndex": 3,
+      "explanation": "JustLend sTRX's protocol category is based on DefiLlama data as of 2026-12-02.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.5,
+        "volatility": 0.06688443720055597
+      },
+      "difficultyScore": 0.28118844372005564
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P15_RECENT_TVL_DIRECTION",
+      "format": "ab",
+      "prompt": "Over the past 30 days, did JustLend sTRX's TVL increase or decrease?",
+      "choices": [
+        "Decrease",
+        "Increase"
+      ],
+      "answerIndex": 0,
+      "explanation": "JustLend sTRX's TVL decreased over the past 30 days (-7.1%), now at $2.9B.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.0705411889457949,
+        "volatility": 0.06688443720055597
+      },
+      "difficultyScore": 0.4065390169851017
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P33_MULTI_RANKING",
+      "format": "mc4",
+      "prompt": "Rank these Liquid Staking protocols from highest to lowest TVL.",
+      "choices": [
+        "Sanctum Validator LSTs > Binance staked ETH > JustLend sTRX",
+        "Binance staked ETH > JustLend sTRX > Sanctum Validator LSTs",
+        "JustLend sTRX > Binance staked ETH > Sanctum Validator LSTs",
+        "JustLend sTRX > Sanctum Validator LSTs > Binance staked ETH"
+      ],
+      "answerIndex": 1,
+      "explanation": "JustLend sTRX's DeFi metrics is based on DefiLlama data as of 2026-12-02.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.5574853743171267,
+        "volatility": 0.06688443720055597
+      },
+      "difficultyScore": 0.38118844372005567
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P10_TVL_BAND",
+      "format": "mc4",
+      "prompt": "Which TVL range fits JustLend sTRX?",
+      "choices": [
+        "<$50M",
+        "$50M-$250M",
+        "$250M-$1B",
+        "$1B-$5B",
+        ">$5B"
+      ],
+      "answerIndex": 3,
+      "explanation": "JustLend sTRX has $2.9B in TVL, placing it in the $1B-$5B range.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.8488808592,
+        "volatility": 0.06688443720055597
+      },
+      "difficultyScore": 0.28118844372005564
+    }
+  ],
+  "generatedAt": "2026-12-02T20:18:40.637Z"
+}
