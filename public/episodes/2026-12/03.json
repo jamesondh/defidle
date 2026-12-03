@@ -1,0 +1,140 @@
+{
+  "episodeId": "2026-12-03:chain:Ethereum",
+  "dateUtc": "2026-12-03",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Ethereum",
+    "name": "Ethereum"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 5",
+        "Native token: ETH",
+        "Most protocols by count",
+        "Active since: 2017"
+      ],
+      "choices": [
+        "Bitcoin",
+        "Hyperliquid L1",
+        "Arc",
+        "Arbitrum",
+        "Ethereum",
+        "BSC"
+      ],
+      "answerIndex": 4,
+      "explanation": "Ethereum is ranked #1 by TVL with $10B+ locked across 1914 protocols.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.4675
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C2_CHAIN_COMPARISON",
+      "format": "ab",
+      "prompt": "Which chain has higher TVL: Ethereum or Arbitrum?",
+      "choices": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ethereum has 96.7% more TVL than Arbitrum ($36.4B vs $1.2B).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.9670248570988889,
+        "volatility": null
+      },
+      "difficultyScore": 0.19749999999999998
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C6_TOP_DEX",
+      "format": "ab",
+      "prompt": "Which DEX is #1 by 24h volume on Ethereum?",
+      "choices": [
+        "Uniswap V3",
+        "Uniswap V4",
+        "Curve DEX",
+        "Metric V1"
+      ],
+      "answerIndex": 0,
+      "explanation": "Uniswap V3 is the top DEX on Ethereum with $1.1B in 24h volume, ahead of Uniswap V4 ($1.1B), Curve DEX ($544M), Metric V1 ($223M).",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.02886499357017526,
+        "volatility": null
+      },
+      "difficultyScore": 0.4628620077157897
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Ethereum hit its all-time high TVL?",
+      "choices": [
+        "Nov 2021",
+        "Oct 2023",
+        "Apr 2025",
+        "Nov 2024",
+        "Nov 2020",
+        "Nov 2023"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ethereum's historical TVL peak is based on DefiLlama data as of 2026-12-03.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.47750000000000004
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C4_GROWTH_RANKING",
+      "format": "mc4",
+      "prompt": "Which of these chains grew the most in TVL over the past 30 days?",
+      "choices": [
+        "Solana",
+        "Ethereum",
+        "Ink",
+        "Polygon"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ink had the highest 30-day TVL growth at 172.8%, outpacing Polygon (-11.5%), Solana (-13.9%), Ethereum (-14.9%).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_10",
+        "margin": 1,
+        "volatility": null
+      },
+      "difficultyScore": 0.34750000000000003
+    }
+  ],
+  "generatedAt": "2026-12-03T23:57:41.796Z"
+}
