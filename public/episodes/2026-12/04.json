@@ -1,0 +1,142 @@
+{
+  "episodeId": "2026-12-04:protocol:curve-dex",
+  "dateUtc": "2026-12-04",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "curve-dex",
+    "name": "Curve DEX",
+    "category": "Dexs"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Dexs",
+        "Chains: 10+ chains",
+        ">90% TVL on single chain",
+        "Active since: 2020",
+        "TVL: $500M-$1B",
+        "7d change: down 1-10%"
+      ],
+      "choices": [
+        "Steakhouse Financial",
+        "Uniswap V4",
+        "Maple",
+        "Curve DEX",
+        "Arbitrum Bridge"
+      ],
+      "answerIndex": 3,
+      "explanation": "Curve DEX is a Dexs protocol deployed on 32 chains with $932M TVL.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": null,
+        "volatility": 0.07896178779684093
+      },
+      "difficultyScore": 0.4803961787796841
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P2_CROSSCHAIN",
+      "format": "ab",
+      "prompt": "Where does Curve DEX have higher TVL?",
+      "choices": [
+        "Fraxtal",
+        "Ethereum"
+      ],
+      "answerIndex": 1,
+      "explanation": "Curve DEX has 99% more TVL on Ethereum ($889M) compared to Fraxtal ($7M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.9918187879289244,
+        "volatility": 0.07896178779684093
+      },
+      "difficultyScore": 0.2103961787796841
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P5_FEES_REVENUE",
+      "format": "mc4",
+      "prompt": "What percentage of Curve DEX's fees became protocol revenue over the past 7 days?",
+      "choices": [
+        "<10%",
+        "10-30%",
+        "30-60%",
+        ">60%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Curve DEX generated $1M in fees over the past 7 days, with 19% going to protocol revenue.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.3755703347484798,
+        "volatility": 0.07896178779684093
+      },
+      "difficultyScore": 0.3003961787796841
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P4_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Curve DEX hit its all-time high TVL?",
+      "choices": [
+        "Mar 2022",
+        "Feb 2024",
+        "Sep 2025",
+        "Jan 2022",
+        "Feb 2021",
+        "Sep 2023"
+      ],
+      "answerIndex": 3,
+      "explanation": "Curve DEX reached its all-time high TVL of $24.3B in Jan 2022.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.25,
+        "volatility": 0.07896178779684093
+      },
+      "difficultyScore": 0.4903961787796841
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P3_CONCENTRATION",
+      "format": "mc4",
+      "prompt": "What share of Curve DEX's TVL is on its top chain (Ethereum)?",
+      "choices": [
+        "<25%",
+        "25-50%",
+        "50-75%",
+        ">75%"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ethereum holds 95% of Curve DEX's total TVL ($889M of $932M).",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.8143292603318959,
+        "volatility": 0.07896178779684093
+      },
+      "difficultyScore": 0.3003961787796841
+    }
+  ],
+  "generatedAt": "2026-12-04T13:13:04.248Z"
+}
