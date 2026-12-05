@@ -1,0 +1,139 @@
+{
+  "episodeId": "2026-12-05:chain:Stable",
+  "dateUtc": "2026-12-05",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Stable",
+    "name": "Stable"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 20",
+        "Native token: STABLE",
+        "Protocols: 20-50"
+      ],
+      "choices": [
+        "Anubis",
+        "Cronos",
+        "Stable",
+        "Tempo",
+        "Pharos",
+        "Ink"
+      ],
+      "answerIndex": 2,
+      "explanation": "Stable is ranked #20 by TVL with $100M-$500M locked across 29 protocols.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.47950000000000004
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C2_CHAIN_COMPARISON",
+      "format": "ab",
+      "prompt": "Which chain has higher TVL: Stable or Near?",
+      "choices": [
+        "Near",
+        "Stable"
+      ],
+      "answerIndex": 1,
+      "explanation": "Stable has 29.9% more TVL than Near ($194M vs $136M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.2987493183898484,
+        "volatility": null
+      },
+      "difficultyScore": 0.2095
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C4_GROWTH_RANKING",
+      "format": "mc4",
+      "prompt": "Which of these chains grew the most in TVL over the past 30 days?",
+      "choices": [
+        "TON",
+        "Arc",
+        "Ethereum",
+        "Stable"
+      ],
+      "answerIndex": 3,
+      "explanation": "Stable had the highest 30-day TVL growth at 609.0%, outpacing Arc (+4.8%), TON (-7.3%), Ethereum (-14.9%).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 1,
+        "volatility": null
+      },
+      "difficultyScore": 0.35950000000000004
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Stable hit its all-time high TVL?",
+      "choices": [
+        "Apr 2026",
+        "Aug 2026",
+        "Jun 2026",
+        "Mar 2026",
+        "Dec 2026",
+        "Nov 2026"
+      ],
+      "answerIndex": 4,
+      "explanation": "Stable's historical TVL peak is based on DefiLlama data as of 2026-12-05.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.48950000000000005
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C6_TOP_DEX",
+      "format": "mc4",
+      "prompt": "Which DEX is #1 by 24h volume on Stable?",
+      "choices": [
+        "Stable Swap V3",
+        "DyorSwap Launchpad",
+        "Curve DEX",
+        "GASSSS"
+      ],
+      "answerIndex": 3,
+      "explanation": "GASSSS is the top DEX on Stable with $29K in 24h volume, ahead of Stable Swap V3 ($1K), DyorSwap Launchpad ($396), Curve DEX ($1).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.9611380018804193,
+        "volatility": null
+      },
+      "difficultyScore": 0.29950000000000004
+    }
+  ],
+  "generatedAt": "2026-12-05T06:15:49.223Z"
+}
