@@ -1,0 +1,141 @@
+{
+  "episodeId": "2026-12-06:protocol:ccip",
+  "dateUtc": "2026-12-06",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "ccip",
+    "name": "CCIP",
+    "category": "Bridge"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Bridge",
+        "Chains: 10+ chains",
+        "TVL: $1B-$5B",
+        "7d change: down 1-10%"
+      ],
+      "choices": [
+        "JustLend sTRX",
+        "SparkLend",
+        "JustLend V1",
+        "CCIP",
+        "Merlins Seal",
+        "LayerZero V2"
+      ],
+      "answerIndex": 3,
+      "explanation": "CCIP is a Bridge protocol deployed on 21 chains with $1.6B TVL.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": null,
+        "volatility": 0.09263892922891233
+      },
+      "difficultyScore": 0.4817638929228913
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P2_CROSSCHAIN",
+      "format": "ab",
+      "prompt": "Where does CCIP have higher TVL?",
+      "choices": [
+        "Avalanche",
+        "Ethereum"
+      ],
+      "answerIndex": 1,
+      "explanation": "CCIP has 97% more TVL on Ethereum ($1.2B) compared to Avalanche ($40M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.9657635366295171,
+        "volatility": 0.09263892922891233
+      },
+      "difficultyScore": 0.21176389292289124
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P22_CATEGORY_MARKET_SHARE",
+      "format": "mc4",
+      "prompt": "What share of Bridge TVL does CCIP hold?",
+      "choices": [
+        "<10%",
+        "10-25%",
+        "25-50%",
+        ">50%"
+      ],
+      "answerIndex": 0,
+      "explanation": "CCIP holds 5% of Bridge TVL ($1.6B of $32.3B total).",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.5200005584638208,
+        "volatility": 0.09263892922891233
+      },
+      "difficultyScore": 0.3017638929228913
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P4_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did CCIP hit its all-time high TVL?",
+      "choices": [
+        "Mar 2025",
+        "Oct 2025",
+        "Mar 2026",
+        "Feb 2026",
+        "Sep 2025",
+        "Oct 2026"
+      ],
+      "answerIndex": 2,
+      "explanation": "CCIP reached its all-time high TVL of $2.1B in Mar 2026.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.25,
+        "volatility": 0.09263892922891233
+      },
+      "difficultyScore": 0.49176389292289124
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P30_CHAIN_EXPANSION",
+      "format": "mc4",
+      "prompt": "How many blockchains is CCIP deployed on?",
+      "choices": [
+        "1-10",
+        "11-20",
+        "21-30",
+        ">30"
+      ],
+      "answerIndex": 2,
+      "explanation": "CCIP's multi-chain deployment is based on DefiLlama data as of 2026-12-06.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.6,
+        "volatility": 0.09263892922891233
+      },
+      "difficultyScore": 0.3017638929228913
+    }
+  ],
+  "generatedAt": "2026-12-06T05:59:53.796Z"
+}
