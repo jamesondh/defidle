@@ -1,0 +1,137 @@
+{
+  "episodeId": "2026-12-08:chain:Pharos",
+  "dateUtc": "2026-12-08",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Pharos",
+    "name": "Pharos"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc4",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 50",
+        "Native token: PROS",
+        "Protocols: <20"
+      ],
+      "choices": [
+        "Avalanche",
+        "Plasma",
+        "Tempo",
+        "Pharos"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pharos is ranked #24 by TVL with $100M-$500M locked across 19 protocols.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.38950000000000007
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C2_CHAIN_COMPARISON",
+      "format": "ab",
+      "prompt": "Which chain has higher TVL: Pharos or Tempo?",
+      "choices": [
+        "Tempo",
+        "Pharos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pharos has 42.1% more TVL than Tempo ($109M vs $63M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.4208738276958656,
+        "volatility": null
+      },
+      "difficultyScore": 0.2095
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C4_GROWTH_RANKING",
+      "format": "mc4",
+      "prompt": "Which of these chains grew the most in TVL over the past 30 days?",
+      "choices": [
+        "Pharos",
+        "TON",
+        "Ink",
+        "Stable"
+      ],
+      "answerIndex": 3,
+      "explanation": "Stable had the highest 30-day TVL growth at 723.7%, outpacing Ink (+196.4%), Pharos (-2.7%), TON (-20.4%).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 1,
+        "volatility": null
+      },
+      "difficultyScore": 0.35950000000000004
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Pharos hit its all-time high TVL?",
+      "choices": [
+        "Oct 2026",
+        "Jul 2026",
+        "Jun 2026",
+        "May 2026",
+        "Dec 2026",
+        "Nov 2026"
+      ],
+      "answerIndex": 4,
+      "explanation": "Pharos's historical TVL peak is based on DefiLlama data as of 2026-12-08.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.48950000000000005
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C10_PROTOCOL_COUNT",
+      "format": "mc4",
+      "prompt": "How many DeFi protocols are deployed on Pharos?",
+      "choices": [
+        "<50",
+        "50-100",
+        "100-250",
+        ">250"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pharos's protocol deployment count is based on DefiLlama data as of 2026-12-08.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 1,
+        "volatility": null
+      },
+      "difficultyScore": 0.29950000000000004
+    }
+  ],
+  "generatedAt": "2026-12-08T09:58:30.745Z"
+}
