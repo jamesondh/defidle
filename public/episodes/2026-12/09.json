@@ -1,0 +1,142 @@
+{
+  "episodeId": "2026-12-09:protocol:uniswap-v3",
+  "dateUtc": "2026-12-09",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "uniswap-v3",
+    "name": "Uniswap V3",
+    "category": "Dexs"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Dexs",
+        "Chains: 10+ chains",
+        "Active since: 2021",
+        "TVL: $1B-$5B",
+        "7d change: down >10%"
+      ],
+      "choices": [
+        "Uniswap V3",
+        "JustLend sTRX",
+        "CCIP",
+        "PancakeSwap AMM",
+        "Uniswap V4",
+        "Hyperliquid Earn"
+      ],
+      "answerIndex": 0,
+      "explanation": "Uniswap V3 is a Dexs protocol deployed on 45 chains with $1.1B TVL.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": null,
+        "volatility": 0.20935655850802581
+      },
+      "difficultyScore": 0.4934356558508026
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P2_CROSSCHAIN",
+      "format": "ab",
+      "prompt": "Where does Uniswap V3 have higher TVL?",
+      "choices": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "answerIndex": 1,
+      "explanation": "Uniswap V3 has 88% more TVL on Ethereum ($588M) compared to Arbitrum ($68M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.8837443323643296,
+        "volatility": 0.20935655850802581
+      },
+      "difficultyScore": 0.2234356558508026
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P5_FEES_REVENUE",
+      "format": "mc4",
+      "prompt": "What percentage of Uniswap V3's fees became protocol revenue over the past 7 days?",
+      "choices": [
+        "<10%",
+        "10-30%",
+        "30-60%",
+        ">60%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Uniswap V3 generated $13M in fees over the past 7 days, with 18% going to protocol revenue.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.30657027558750893,
+        "volatility": 0.20935655850802581
+      },
+      "difficultyScore": 0.31343565585080263
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P4_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Uniswap V3 hit its all-time high TVL?",
+      "choices": [
+        "Oct 2021",
+        "Sep 2024",
+        "Aug 2022",
+        "Jan 2024",
+        "Sep 2026",
+        "Jun 2023"
+      ],
+      "answerIndex": 2,
+      "explanation": "Uniswap V3 reached its all-time high TVL of $4.8B in Aug 2022.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.25,
+        "volatility": 0.20935655850802581
+      },
+      "difficultyScore": 0.5034356558508026
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P8_CHAIN_MEMBERSHIP",
+      "format": "mc4",
+      "prompt": "Which of these chains is Uniswap V3 deployed on?",
+      "choices": [
+        "Ethereum",
+        "Solana",
+        "Fantom",
+        "BSC"
+      ],
+      "answerIndex": 0,
+      "explanation": "Uniswap V3 is deployed on 45 chains including Blast, Lisk, Saga, Boba, Taiko.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.4,
+        "volatility": 0.20935655850802581
+      },
+      "difficultyScore": 0.31343565585080263
+    }
+  ],
+  "generatedAt": "2026-12-09T09:54:53.821Z"
+}
