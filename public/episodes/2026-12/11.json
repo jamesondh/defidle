@@ -1,0 +1,139 @@
+{
+  "episodeId": "2026-12-11:protocol:sentora-curator",
+  "dateUtc": "2026-12-11",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "sentora-curator",
+    "name": "Sentora Curator",
+    "category": "Risk Curators"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Risk Curators",
+        "Chains: 2-5 chains",
+        "TVL rank: top 25"
+      ],
+      "choices": [
+        "Morpho Blue",
+        "Hyperliquid Bridge",
+        "KPK",
+        "Sentora Curator",
+        "Coinbase Bridge",
+        "Nonce Capital"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sentora Curator is a Risk Curators protocol deployed on 5 chains with $2.6B TVL.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": null,
+        "volatility": 0.07244054506493744
+      },
+      "difficultyScore": 0.46174405450649375
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P2_CROSSCHAIN",
+      "format": "ab",
+      "prompt": "Where does Sentora Curator have higher TVL?",
+      "choices": [
+        "Solana",
+        "Ethereum"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sentora Curator has 77% more TVL on Ethereum ($1.5B) compared to Solana ($353M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.7709346493191435,
+        "volatility": 0.07244054506493744
+      },
+      "difficultyScore": 0.19174405450649373
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P5_FEES_REVENUE",
+      "format": "mc4",
+      "prompt": "What percentage of Sentora Curator's fees became protocol revenue over the past 7 days?",
+      "choices": [
+        "<10%",
+        "10-30%",
+        "30-60%",
+        ">60%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sentora Curator generated $1M in fees over the past 7 days, with 13% going to protocol revenue.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.10827525877839839,
+        "volatility": 0.07244054506493744
+      },
+      "difficultyScore": 0.4518137439724157
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P4_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Sentora Curator hit its all-time high TVL?",
+      "choices": [
+        "Nov 2026",
+        "Apr 2026",
+        "Dec 2025",
+        "Jan 2026",
+        "Nov 2025",
+        "Aug 2026"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sentora Curator reached its all-time high TVL of $2.8B in Nov 2026.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.25,
+        "volatility": 0.07244054506493744
+      },
+      "difficultyScore": 0.4717440545064938
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P6_TVL_TREND",
+      "format": "tf",
+      "prompt": "Sentora Curator's TVL increased over the past 30 days.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answerIndex": 1,
+      "answerValue": false,
+      "explanation": "Sentora Curator's TVL trend is based on DefiLlama data as of 2026-12-11.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "tf",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.06595834011351778,
+        "volatility": 0.07244054506493744
+      },
+      "difficultyScore": 0.3225940463702724
+    }
+  ],
+  "generatedAt": "2026-12-11T13:51:51.214Z"
+}
