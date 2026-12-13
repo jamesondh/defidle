@@ -1,0 +1,138 @@
+{
+  "episodeId": "2026-12-13:protocol:jupiter-perpetual-exchange",
+  "dateUtc": "2026-12-13",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "jupiter-perpetual-exchange",
+    "name": "Jupiter Perpetual Exchange",
+    "category": "Derivatives"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc4",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Derivatives",
+        "Chains: single-chain",
+        "TVL: $500M-$1B",
+        "7d change: up 1-10%"
+      ],
+      "choices": [
+        "GMX EVM",
+        "Jupiter Perpetual Exchange",
+        "Portal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jupiter Perpetual Exchange is a Derivatives protocol deployed on 1 chains with $512M TVL.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": null,
+        "volatility": 0.16509272754962612
+      },
+      "difficultyScore": 0.3990092727549627
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P13_TVL_RANK_COMPARISON",
+      "format": "ab",
+      "prompt": "Which protocol has higher TVL?",
+      "choices": [
+        "Jupiter Perpetual Exchange",
+        "Portal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Portal has higher TVL than Jupiter Perpetual Exchange ($886M vs $512M, a 42.2% difference).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.42235735354240783,
+        "volatility": 0.16509272754962612
+      },
+      "difficultyScore": 0.21900927275496263
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P5_FEES_REVENUE",
+      "format": "mc4",
+      "prompt": "What percentage of Jupiter Perpetual Exchange's fees became protocol revenue over the past 7 days?",
+      "choices": [
+        "<10%",
+        "10-30%",
+        "30-60%",
+        ">60%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jupiter Perpetual Exchange generated $1M in fees over the past 7 days, with 25% going to protocol revenue.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.20000072421312431,
+        "volatility": 0.16509272754962612
+      },
+      "difficultyScore": 0.36900840369921345
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P4_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Jupiter Perpetual Exchange hit its all-time high TVL?",
+      "choices": [
+        "Nov 2026",
+        "Jun 2024",
+        "Jul 2026",
+        "Sep 2025",
+        "Jan 2026",
+        "Mar 2025"
+      ],
+      "answerIndex": 3,
+      "explanation": "Jupiter Perpetual Exchange reached its all-time high TVL of $2.7B in Sep 2025.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.25,
+        "volatility": 0.16509272754962612
+      },
+      "difficultyScore": 0.49900927275496265
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P8_CHAIN_MEMBERSHIP",
+      "format": "mc4",
+      "prompt": "Which of these chains is Jupiter Perpetual Exchange deployed on?",
+      "choices": [
+        "Polygon",
+        "BSC",
+        "Solana",
+        "Fantom"
+      ],
+      "answerIndex": 2,
+      "explanation": "Jupiter Perpetual Exchange is deployed on 1 chains including Solana.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.4,
+        "volatility": 0.16509272754962612
+      },
+      "difficultyScore": 0.30900927275496265
+    }
+  ],
+  "generatedAt": "2026-12-13T11:53:21.682Z"
+}
