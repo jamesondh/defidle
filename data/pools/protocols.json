@@ -5,7 +5,7 @@
       "name": "Lido Liquid Staking",
       "category": "Liquid Staking",
       "tvlRank": 1,
-      "tvl": 13976507804.588379,
+      "tvl": 14193465299.09387,
       "chains": [
         "Ethereum",
         "Solana",
@@ -16,15 +16,15 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 2177,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 2185,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "aave-v3",
       "name": "Aave V3",
       "category": "Lending",
       "tvlRank": 2,
-      "tvl": 12615018674.762133,
+      "tvl": 12581539572.70867,
       "chains": [
         "Ethereum",
         "Base",
@@ -40,8 +40,8 @@
         "Mantle",
         "MegaETH",
         "Linea",
-        "Celo",
         "Sonic",
+        "Celo",
         "Scroll",
         "zkSync Era",
         "Metis",
@@ -51,35 +51,35 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1728,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1736,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "morpho-blue",
       "name": "Morpho Blue",
       "category": "Lending",
       "tvlRank": 3,
-      "tvl": 8001804034.719006,
+      "tvl": 8454946719.567304,
       "chains": [
         "Ethereum",
         "Base",
         "Robinhood Chain",
-        "Arc",
         "Stable",
-        "Arbitrum",
-        "Monad",
+        "Arc",
         "Pharos",
-        "Hyperliquid L1",
+        "Arbitrum",
         "X Layer",
+        "Monad",
+        "Hyperliquid L1",
         "Tempo",
         "Flare",
         "World Chain",
         "Katana",
         "Citrea",
         "Etherlink",
-        "Morph",
         "Optimism",
         "Polygon",
+        "Morph",
         "Unichain",
         "MegaETH",
         "Plume Mainnet",
@@ -111,30 +111,30 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1057,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1065,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "ssv-network",
       "name": "SSV Network",
       "category": "Staking Pool",
       "tvlRank": 4,
-      "tvl": 7430637065.314516,
+      "tvl": 7474547955.494837,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 307,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 315,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "layerzero-v2",
       "name": "LayerZero V2",
       "category": "Bridge",
       "tvlRank": 5,
-      "tvl": 6690034851.987261,
+      "tvl": 6959571468.09034,
       "chains": [
         "Ethereum",
         "Arbitrum",
@@ -145,56 +145,56 @@
         "Solana",
         "Flare",
         "Citrea",
+        "Peaq",
         "Stable",
         "Hyperliquid L1",
         "Polygon",
-        "Peaq",
         "Plasma",
         "Somnia",
         "Gensyn",
         "Abstract",
         "Fraxtal",
-        "Hemi",
         "Avalanche",
-        "TAC",
+        "Hemi",
         "Kava",
+        "TAC",
         "zkSync Era",
         "Sei",
-        "0G",
         "Optimism",
         "Goat",
         "Fantom",
         "Mantle",
-        "Metis",
         "RSK",
+        "Metis",
         "Chiliz",
+        "0G",
+        "Manta",
         "Telos",
         "Celo",
-        "Robinhood Chain",
+        "Katana",
         "Soneium",
         "Linea",
-        "Katana",
+        "Robinhood Chain",
         "Cronos",
-        "Scroll",
         "Unichain",
         "Vana",
-        "Berachain",
         "Ink",
+        "Berachain",
         "Sonic",
         "Redbelly",
-        "Plume Mainnet",
         "Conflux",
-        "Flow",
+        "Scroll",
         "Astar",
-        "Mode",
+        "Flow",
         "CORE",
+        "Mode",
         "Story",
-        "Manta",
         "xDai",
         "XDC",
         "LightLink",
         "Monad",
         "XPLA",
+        "Plume Mainnet",
         "X Layer",
         "Tempo",
         "Blast",
@@ -214,6 +214,7 @@
         "Moonbeam",
         "Polygon zkEVM",
         "Zora",
+        "Sophon",
         "Ethereal",
         "Etherlink",
         "Codex",
@@ -221,25 +222,24 @@
         "TomoChain",
         "Rayls",
         "Apex Fusion",
-        "zkVerify",
         "Irys",
-        "Bittensor EVM",
+        "zkVerify",
         "Nibiru",
-        "Klaytn",
-        "Sophon"
+        "Bittensor EVM",
+        "Klaytn"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 218,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 226,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "binance-staked-eth",
       "name": "Binance staked ETH",
       "category": "Liquid Staking",
       "tvlRank": 6,
-      "tvl": 5615623544.427339,
+      "tvl": 5720154732.372348,
       "chains": [
         "Ethereum",
         "Binance"
@@ -247,15 +247,30 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1317,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1325,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "wbtc",
+      "name": "WBTC",
+      "category": "Bridge",
+      "tvlRank": 7,
+      "tvl": 5593544885.968707,
+      "chains": [
+        "Bitcoin"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 2874,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "hyperliquid-bridge",
       "name": "Hyperliquid Bridge",
       "category": "Bridge",
-      "tvlRank": 7,
-      "tvl": 5577895704.055613,
+      "tvlRank": 8,
+      "tvl": 5463156762.69606,
       "chains": [
         "Hyperliquid L1",
         "Arbitrum"
@@ -263,90 +278,75 @@
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 1276,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "wbtc",
-      "name": "WBTC",
-      "category": "Bridge",
-      "tvlRank": 8,
-      "tvl": 5424240317.268497,
-      "chains": [
-        "Bitcoin"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 2866,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1284,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "ethena-usde",
       "name": "Ethena USDe",
       "category": "Basis Trading",
       "tvlRank": 9,
-      "tvl": 4619751227.683916,
+      "tvl": 4768470479.339952,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1088,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1096,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "sky-lending",
       "name": "Sky Lending",
       "category": "CDP",
       "tvlRank": 10,
-      "tvl": 3845373915.8536396,
+      "tvl": 3992165898.5518675,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 2893,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 2901,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "usdt0",
-      "name": "USDT0",
+      "slug": "tenet",
+      "name": "TENET",
       "category": "Bridge",
       "tvlRank": 11,
-      "tvl": 3467548887.634631,
+      "tvl": 3394093115.895688,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 633,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 641,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "eigencloud",
-      "name": "EigenCloud",
-      "category": "Restaking",
+      "slug": "binance-bitcoin",
+      "name": "Binance Bitcoin",
+      "category": "Bridge",
       "tvlRank": 12,
-      "tvl": 3466401134.623363,
+      "tvl": 3254579315.1031723,
       "chains": [
-        "Ethereum"
+        "Bitcoin"
       ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
+      "hasFeesData": false,
+      "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 1271,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 844,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "coinbase-bridge",
       "name": "Coinbase Bridge",
       "category": "Bridge",
       "tvlRank": 13,
-      "tvl": 3140768996.2027574,
+      "tvl": 3224079476.848862,
       "chains": [
         "Bitcoin",
         "Ripple",
@@ -357,50 +357,65 @@
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 703,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 711,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "binance-bitcoin",
-      "name": "Binance Bitcoin",
-      "category": "Bridge",
+      "slug": "eigencloud",
+      "name": "EigenCloud",
+      "category": "Restaking",
       "tvlRank": 14,
-      "tvl": 3140264509.1256704,
+      "tvl": 3104777980.128967,
       "chains": [
-        "Bitcoin"
+        "Ethereum"
       ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
+      "hasFeesData": true,
+      "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 836,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1279,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "ether.fi-stake",
       "name": "ether.fi Stake",
       "category": "Liquid Staking",
       "tvlRank": 15,
-      "tvl": 2792089674.384638,
+      "tvl": 2862772948.801833,
       "chains": [
         "Ethereum",
         "Base",
-        "Optimism",
         "Arbitrum",
         "Berachain",
+        "Optimism",
         "Scroll"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1375,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1383,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "justlend-strx",
+      "name": "JustLend sTRX",
+      "category": "Liquid Staking",
+      "tvlRank": 16,
+      "tvl": 2737314767.229195,
+      "chains": [
+        "Tron"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 82,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "sparklend",
       "name": "SparkLend",
       "category": "Lending",
-      "tvlRank": 16,
-      "tvl": 2628883720.651415,
+      "tvlRank": 17,
+      "tvl": 2725427723.8950396,
       "chains": [
         "Ethereum",
         "xDai"
@@ -408,99 +423,71 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1315,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "justlend-strx",
-      "name": "JustLend sTRX",
-      "category": "Liquid Staking",
-      "tvlRank": 17,
-      "tvl": 2600787499.2117376,
-      "chains": [
-        "Tron"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 74,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1323,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "sentora-curator",
       "name": "Sentora Curator",
       "category": "Risk Curators",
       "tvlRank": 18,
-      "tvl": 2508038453.0199246,
+      "tvl": 2568355218.3982515,
       "chains": [
         "Ethereum",
         "Ink",
         "Solana",
-        "Tempo"
+        "Tempo",
+        "Plasma"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 436,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 444,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "justlend-v1",
       "name": "JustLend V1",
       "category": "Lending",
       "tvlRank": 19,
-      "tvl": 2470433595.6862693,
+      "tvl": 2523320028.153456,
       "chains": [
         "Tron"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1861,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1869,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "arbitrum-bridge",
       "name": "Arbitrum Bridge",
       "category": "Canonical Bridge",
       "tvlRank": 20,
-      "tvl": 2384878174.6332884,
+      "tvl": 2427142266.7852993,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 1118,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "base-bridge",
-      "name": "Base Bridge",
-      "category": "Canonical Bridge",
-      "tvlRank": 21,
-      "tvl": 2228565790.0961394,
-      "chains": [
-        "Ethereum"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 1118,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1126,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "steakhouse-financial",
       "name": "Steakhouse Financial",
       "category": "Risk Curators",
-      "tvlRank": 22,
-      "tvl": 2031895806.9917011,
+      "tvlRank": 21,
+      "tvl": 2156570891.7773876,
       "chains": [
         "Base",
         "Ethereum",
         "Robinhood Chain",
         "Arbitrum",
         "Solana",
+        "X Layer",
         "Monad",
         "Arc",
         "Katana",
@@ -511,48 +498,82 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 740,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 748,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "polygon-bridge",
-      "name": "Polygon Bridge",
+      "slug": "base-bridge",
+      "name": "Base Bridge",
       "category": "Canonical Bridge",
-      "tvlRank": 23,
-      "tvl": 1960188917.6139565,
+      "tvlRank": 22,
+      "tvl": 2149448858.4657264,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 2081,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1126,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "polygon-bridge",
+      "name": "Polygon Bridge",
+      "category": "Canonical Bridge",
+      "tvlRank": 23,
+      "tvl": 1938209587.583738,
+      "chains": [
+        "Ethereum"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 2089,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "maple",
+      "name": "Maple",
+      "category": "Lending",
+      "tvlRank": 24,
+      "tvl": 1797283432.4144526,
+      "chains": [
+        "Bitcoin",
+        "Ethereum",
+        "Ripple",
+        "Hyperliquid L1",
+        "Solana"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 2034,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "ccip",
       "name": "CCIP",
       "category": "Bridge",
-      "tvlRank": 24,
-      "tvl": 1578286516.8867853,
+      "tvlRank": 25,
+      "tvl": 1601957849.0132484,
       "chains": [
         "Ethereum",
         "Solana",
         "Avalanche",
-        "Hyperliquid L1",
         "Base",
+        "Hyperliquid L1",
         "Arbitrum",
+        "0G",
         "Bittensor EVM",
         "Ronin",
-        "0G",
         "Pharos",
         "Optimism",
         "Binance",
         "BOB",
-        "Astar",
         "World Chain",
         "zkSync Era",
         "Polygon",
+        "Astar",
         "Linea",
         "HashKey Chain",
         "Sonic",
@@ -561,110 +582,113 @@
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 716,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "maple",
-      "name": "Maple",
-      "category": "Lending",
-      "tvlRank": 25,
-      "tvl": 1526296959.717348,
-      "chains": [
-        "Ethereum",
-        "Bitcoin",
-        "Ripple",
-        "Hyperliquid L1",
-        "Solana"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 2026,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 724,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "justcryptos",
       "name": "JustCryptos",
       "category": "Bridge",
       "tvlRank": 26,
-      "tvl": 1522574966.13,
+      "tvl": 1557767711.42,
       "chains": [
         "Tron"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 1872,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "spark-liquidity-layer",
-      "name": "Spark Liquidity Layer",
-      "category": "Onchain Capital Allocator",
-      "tvlRank": 27,
-      "tvl": 1454721396.9478745,
-      "chains": [
-        "Ethereum",
-        "X Layer",
-        "Arbitrum",
-        "Base",
-        "Robinhood Chain",
-        "Optimism",
-        "Avalanche",
-        "Unichain"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 612,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1880,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "hyperliquid-earn",
       "name": "Hyperliquid Earn",
       "category": "Lending",
-      "tvlRank": 28,
-      "tvl": 1414648162.4820352,
+      "tvlRank": 27,
+      "tvl": 1467981835.187242,
       "chains": [
         "Hyperliquid L1"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 86,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 94,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "spark-liquidity-layer",
+      "name": "Spark Liquidity Layer",
+      "category": "Onchain Capital Allocator",
+      "tvlRank": 28,
+      "tvl": 1436980647.8224733,
+      "chains": [
+        "Ethereum",
+        "X Layer",
+        "Arbitrum",
+        "Base",
+        "Optimism",
+        "Avalanche",
+        "Unichain",
+        "Robinhood Chain"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 620,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "falcon-finance",
       "name": "Falcon Finance",
       "category": "Basis Trading",
       "tvlRank": 29,
-      "tvl": 1300153016.791218,
+      "tvl": 1411759171.4501133,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 432,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 440,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "spark-savings",
+      "name": "Spark Savings",
+      "category": "Yield",
+      "tvlRank": 30,
+      "tvl": 1344118022.5276918,
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "X Layer",
+        "Robinhood Chain",
+        "Base",
+        "Optimism",
+        "Avalanche",
+        "Unichain"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 459,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "gauntlet",
       "name": "Gauntlet",
       "category": "Risk Curators",
-      "tvlRank": 30,
-      "tvl": 1296318380.696306,
+      "tvlRank": 31,
+      "tvl": 1331580369.4594498,
       "chains": [
         "Base",
         "Binance",
         "Ethereum",
         "Arbitrum",
         "Arc",
+        "X Layer",
         "Stable",
         "Morph",
-        "X Layer",
         "Solana",
         "Hyperliquid L1",
         "Polygon",
@@ -676,15 +700,15 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1167,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1175,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "veda",
       "name": "Veda",
       "category": "Onchain Capital Allocator",
-      "tvlRank": 31,
-      "tvl": 1245969245.5675662,
+      "tvlRank": 32,
+      "tvl": 1260674237.1619813,
       "chains": [
         "Ink",
         "Ethereum",
@@ -692,10 +716,10 @@
         "Monad",
         "Plasma",
         "Hyperliquid L1",
-        "Arbitrum",
         "Base",
-        "Berachain",
+        "Arbitrum",
         "Sonic",
+        "Berachain",
         "Binance",
         "BOB",
         "Scroll"
@@ -703,15 +727,15 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 790,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 798,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "uniswap-v3",
       "name": "Uniswap V3",
       "category": "Dexs",
-      "tvlRank": 32,
-      "tvl": 1072117757.588271,
+      "tvlRank": 33,
+      "tvl": 1075620046.5624647,
       "chains": [
         "Ethereum",
         "Base",
@@ -738,14 +762,13 @@
         "Filecoin",
         "XDC",
         "Telos",
-        "Elysium Kinetiq",
         "Nibiru",
         "BOB",
-        "Lens",
+        "Elysium Kinetiq",
         "Hemi",
         "Linea",
-        "Redbelly",
         "Boba",
+        "Redbelly",
         "Scroll",
         "Sonic",
         "Taiko",
@@ -757,42 +780,21 @@
         "MegaETH",
         "Blast",
         "Lisk",
-        "Saga"
+        "Saga",
+        "Lens"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": true,
-      "historyDays": 2040,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "spark-savings",
-      "name": "Spark Savings",
-      "category": "Yield",
-      "tvlRank": 33,
-      "tvl": 1052124882.6441587,
-      "chains": [
-        "Ethereum",
-        "Arbitrum",
-        "X Layer",
-        "Robinhood Chain",
-        "Base",
-        "Optimism",
-        "Avalanche",
-        "Unichain"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 451,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 2047,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "pancakeswap-amm",
       "name": "PancakeSwap AMM",
       "category": "Dexs",
       "tvlRank": 34,
-      "tvl": 1044393786.1406525,
+      "tvl": 1035462820.2399912,
       "chains": [
         "Binance",
         "Arbitrum",
@@ -809,30 +811,47 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": true,
-      "historyDays": 2054,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 2062,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "kamino-lend",
-      "name": "Kamino Lend",
-      "category": "Lending",
+      "slug": "obol",
+      "name": "Obol",
+      "category": "Staking Pool",
       "tvlRank": 35,
-      "tvl": 1010242877.2437282,
+      "tvl": 1010722689.364151,
       "chains": [
-        "Solana"
+        "Ethereum"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1151,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 887,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "usdd",
+      "name": "USDD",
+      "category": "CDP",
+      "tvlRank": 36,
+      "tvl": 1005580830.1055666,
+      "chains": [
+        "Tron",
+        "Ethereum",
+        "Binance"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 641,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "compound-v3",
       "name": "Compound V3",
       "category": "Lending",
-      "tvlRank": 36,
-      "tvl": 941553859.8541348,
+      "tvlRank": 37,
+      "tvl": 970326819.3659148,
       "chains": [
         "Ethereum",
         "Arbitrum",
@@ -848,91 +867,15 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1562,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "obol",
-      "name": "Obol",
-      "category": "Staking Pool",
-      "tvlRank": 37,
-      "tvl": 919703871.2323745,
-      "chains": [
-        "Ethereum"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 879,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "jupiter-lend",
-      "name": "Jupiter Lend",
-      "category": "Lending",
-      "tvlRank": 38,
-      "tvl": 893262424.7608658,
-      "chains": [
-        "Solana"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 474,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "curve-dex",
-      "name": "Curve DEX",
-      "category": "Dexs",
-      "tvlRank": 39,
-      "tvl": 885247842.3847966,
-      "chains": [
-        "Ethereum",
-        "Etherlink",
-        "Fraxtal",
-        "Monad",
-        "Polygon",
-        "Arbitrum",
-        "Base",
-        "Plasma",
-        "Avalanche",
-        "xDai",
-        "Optimism",
-        "Fantom",
-        "X Layer",
-        "Celo",
-        "Hyperliquid L1",
-        "Sonic",
-        "Kava",
-        "Robinhood Chain",
-        "Binance",
-        "XDC",
-        "Aurora",
-        "Plume Mainnet",
-        "Taiko",
-        "TAC",
-        "Stable",
-        "Ink",
-        "Unichain",
-        "Moonbeam",
-        "Mantle",
-        "Corn",
-        "Arc",
-        "Harmony"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": true,
-      "historyDays": 2492,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1570,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "uniswap-v4",
       "name": "Uniswap V4",
       "category": "Dexs",
-      "tvlRank": 40,
-      "tvl": 878118025.9658326,
+      "tvlRank": 38,
+      "tvl": 925090236.5727429,
       "chains": [
         "Ethereum",
         "Robinhood Chain",
@@ -941,11 +884,11 @@
         "Monad",
         "Arbitrum",
         "Polygon",
-        "Elysium Kinetiq",
-        "Unichain",
-        "Avalanche",
         "Ink",
+        "Elysium Kinetiq",
+        "Avalanche",
         "X Layer",
+        "Unichain",
         "Arc",
         "Soneium",
         "Tempo",
@@ -961,34 +904,109 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": true,
-      "historyDays": 676,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 684,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "concrete",
-      "name": "Concrete",
-      "category": "Onchain Capital Allocator",
-      "tvlRank": 41,
-      "tvl": 867616107.2033659,
+      "slug": "aave-v4",
+      "name": "Aave V4",
+      "category": "Lending",
+      "tvlRank": 39,
+      "tvl": 924317152.6449451,
       "chains": [
         "Ethereum",
-        "Stable",
-        "Arbitrum",
-        "Berachain",
-        "Katana"
+        "Arc",
+        "Avalanche",
+        "Base"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 667,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 259,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "kamino-lend",
+      "name": "Kamino Lend",
+      "category": "Lending",
+      "tvlRank": 40,
+      "tvl": 904561632.0989861,
+      "chains": [
+        "Solana"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 1159,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "jupiter-lend",
+      "name": "Jupiter Lend",
+      "category": "Lending",
+      "tvlRank": 41,
+      "tvl": 895871047.9368231,
+      "chains": [
+        "Solana"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 482,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "curve-dex",
+      "name": "Curve DEX",
+      "category": "Dexs",
+      "tvlRank": 42,
+      "tvl": 879629624.3677756,
+      "chains": [
+        "Ethereum",
+        "Fraxtal",
+        "Etherlink",
+        "Monad",
+        "Polygon",
+        "Arbitrum",
+        "Base",
+        "Plasma",
+        "Avalanche",
+        "xDai",
+        "Fantom",
+        "Optimism",
+        "X Layer",
+        "Celo",
+        "Hyperliquid L1",
+        "Sonic",
+        "Kava",
+        "Binance",
+        "Robinhood Chain",
+        "XDC",
+        "Aurora",
+        "Plume Mainnet",
+        "TAC",
+        "Taiko",
+        "Stable",
+        "Ink",
+        "Unichain",
+        "Moonbeam",
+        "Mantle",
+        "Corn",
+        "Arc",
+        "Harmony"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": true,
+      "historyDays": 2500,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "portal",
       "name": "Portal",
       "category": "Bridge",
-      "tvlRank": 42,
-      "tvl": 862191201.2161419,
+      "tvlRank": 43,
+      "tvl": 877174822.2744055,
       "chains": [
         "Ethereum",
         "Solana",
@@ -996,8 +1014,8 @@
         "Polygon",
         "Near",
         "Avalanche",
-        "Base",
         "Sui",
+        "Base",
         "Arbitrum",
         "Algorand",
         "Optimism",
@@ -1018,48 +1036,53 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1910,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1918,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "sanctum-validator-lsts",
-      "name": "Sanctum Validator LSTs",
-      "category": "Liquid Staking",
-      "tvlRank": 43,
-      "tvl": 856246902.3979897,
-      "chains": [
-        "Solana"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 985,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "aave-v4",
-      "name": "Aave V4",
-      "category": "Lending",
+      "slug": "concrete",
+      "name": "Concrete",
+      "category": "Onchain Capital Allocator",
       "tvlRank": 44,
-      "tvl": 853247901.7267895,
+      "tvl": 876340348.0364403,
       "chains": [
         "Ethereum",
-        "Arc",
-        "Avalanche",
-        "Base"
+        "Stable",
+        "Arbitrum",
+        "Berachain",
+        "Katana"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 251,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 675,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "grove-finance",
+      "name": "Grove Finance",
+      "category": "Onchain Capital Allocator",
+      "tvlRank": 45,
+      "tvl": 872193517.5099968,
+      "chains": [
+        "Ethereum",
+        "Avalanche",
+        "Base",
+        "Plume Mainnet",
+        "Robinhood Chain"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 325,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "unit",
       "name": "Unit",
       "category": "Bridge",
-      "tvlRank": 45,
-      "tvl": 850086172.0348946,
+      "tvlRank": 46,
+      "tvl": 847501437.0638934,
       "chains": [
         "Bitcoin",
         "Zcash",
@@ -1073,32 +1096,30 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": true,
-      "historyDays": 660,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 668,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "usdd",
-      "name": "USDD",
-      "category": "CDP",
-      "tvlRank": 46,
-      "tvl": 831322462.8847561,
+      "slug": "sanctum-validator-lsts",
+      "name": "Sanctum Validator LSTs",
+      "category": "Liquid Staking",
+      "tvlRank": 47,
+      "tvl": 748017997.1321698,
       "chains": [
-        "Tron",
-        "Ethereum",
-        "Binance"
+        "Solana"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 633,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 993,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "venus-core-pool",
       "name": "Venus Core Pool",
       "category": "Lending",
-      "tvlRank": 47,
-      "tvl": 758316652.2237866,
+      "tvlRank": 48,
+      "tvl": 721782896.2443073,
       "chains": [
         "Binance",
         "Ethereum",
@@ -1112,62 +1133,30 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 2203,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 2211,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "grove-finance",
-      "name": "Grove Finance",
-      "category": "Onchain Capital Allocator",
-      "tvlRank": 48,
-      "tvl": 755615478.7579163,
+      "slug": "rocket-pool",
+      "name": "Rocket Pool",
+      "category": "Liquid Staking",
+      "tvlRank": 49,
+      "tvl": 701031039.0268673,
       "chains": [
-        "Ethereum",
-        "Avalanche",
-        "Base",
-        "Plume Mainnet",
-        "Robinhood Chain"
+        "Ethereum"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 317,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "pendle-v2",
-      "name": "Pendle V2",
-      "category": "Yield",
-      "tvlRank": 49,
-      "tvl": 710131062.2485673,
-      "chains": [
-        "Ethereum",
-        "Monad",
-        "Arbitrum",
-        "X Layer",
-        "Binance",
-        "Hyperliquid L1",
-        "Base",
-        "Plasma",
-        "Sonic",
-        "Robinhood Chain",
-        "Mantle",
-        "Avalanche",
-        "Berachain",
-        "Optimism"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": true,
-      "historyDays": 1998,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1899,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "optimism-bridge",
       "name": "Optimism Bridge",
       "category": "Canonical Bridge",
       "tvlRank": 50,
-      "tvl": 701975662.5150515,
+      "tvl": 667564076.4992962,
       "chains": [
         "Ethereum",
         "Base",
@@ -1176,45 +1165,45 @@
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 1118,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1126,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "raydium-amm",
       "name": "Raydium AMM",
       "category": "Dexs",
       "tvlRank": 51,
-      "tvl": 698797931.7771072,
+      "tvl": 650328462.4226792,
       "chains": [
         "Solana"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": true,
-      "historyDays": 2089,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 2097,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "rocket-pool",
-      "name": "Rocket Pool",
-      "category": "Liquid Staking",
+      "slug": "tydro",
+      "name": "Tydro",
+      "category": "Lending",
       "tvlRank": 52,
-      "tvl": 687434501.9106028,
+      "tvl": 632564793.3563112,
       "chains": [
-        "Ethereum"
+        "Ink"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1891,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 427,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "lista-lending",
       "name": "Lista Lending",
       "category": "Lending",
       "tvlRank": 53,
-      "tvl": 655083833.6336181,
+      "tvl": 631101070.2819198,
       "chains": [
         "Binance",
         "Ethereum",
@@ -1223,45 +1212,59 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 599,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 607,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "jito-liquid-staking",
-      "name": "Jito Liquid Staking",
-      "category": "Liquid Staking",
+      "slug": "upshift",
+      "name": "Upshift",
+      "category": "Onchain Capital Allocator",
       "tvlRank": 54,
-      "tvl": 618729363.6211855,
+      "tvl": 604361263.948516,
       "chains": [
-        "Solana"
+        "Ethereum",
+        "Stellar",
+        "Flare",
+        "Monad",
+        "Avalanche",
+        "Hyperliquid L1",
+        "Solana",
+        "Fluent",
+        "Plasma",
+        "Base",
+        "Citrea",
+        "Binance",
+        "Mezo",
+        "Ink",
+        "Sui"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1473,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 740,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "kraken-bitcoin",
       "name": "Kraken Bitcoin",
       "category": "Bridge",
       "tvlRank": 55,
-      "tvl": 577349148.3513731,
+      "tvl": 592617923.3327576,
       "chains": [
         "Bitcoin"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 780,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 788,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "uniswap-v2",
       "name": "Uniswap V2",
       "category": "Dexs",
       "tvlRank": 56,
-      "tvl": 575061942.1478616,
+      "tvl": 584356494.6076633,
       "chains": [
         "Ethereum",
         "Base",
@@ -1285,52 +1288,37 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": true,
-      "historyDays": 2405,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 2413,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "binance-staked-sol",
-      "name": "Binance Staked SOL",
+      "slug": "jito-liquid-staking",
+      "name": "Jito Liquid Staking",
       "category": "Liquid Staking",
       "tvlRank": 57,
-      "tvl": 566827482.5764925,
+      "tvl": 574373543.3383732,
       "chains": [
         "Solana"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 815,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "kinetiq-khype",
-      "name": "Kinetiq kHYPE",
-      "category": "Liquid Staking",
-      "tvlRank": 58,
-      "tvl": 563692157.5013309,
-      "chains": [
-        "Hyperliquid L1"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 507,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1481,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "pancakeswap-amm-v3",
       "name": "PancakeSwap AMM V3",
       "category": "Dexs",
-      "tvlRank": 59,
-      "tvl": 546469362.5300368,
+      "tvlRank": 58,
+      "tvl": 550944108.363829,
       "chains": [
         "Binance",
         "Ethereum",
         "Base",
+        "Robinhood Chain",
         "Solana",
         "Arbitrum",
-        "Robinhood Chain",
         "Monad",
         "zkSync Era",
         "Linea",
@@ -1340,15 +1328,78 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": true,
-      "historyDays": 1344,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1352,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "fluid-lending",
+      "name": "Fluid Lending",
+      "category": "Lending",
+      "tvlRank": 59,
+      "tvl": 546876902.9337133,
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Sui",
+        "Plasma",
+        "Base",
+        "Polygon"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 1028,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "kinetiq-khype",
+      "name": "Kinetiq kHYPE",
+      "category": "Liquid Staking",
+      "tvlRank": 60,
+      "tvl": 537379488.606957,
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 515,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "pendle-v2",
+      "name": "Pendle V2",
+      "category": "Yield",
+      "tvlRank": 61,
+      "tvl": 529595365.23718166,
+      "chains": [
+        "Ethereum",
+        "Monad",
+        "X Layer",
+        "Arbitrum",
+        "Binance",
+        "Hyperliquid L1",
+        "Base",
+        "Plasma",
+        "Sonic",
+        "Robinhood Chain",
+        "Mantle",
+        "Avalanche",
+        "Berachain",
+        "Optimism"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": true,
+      "historyDays": 2006,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "stakewise-v3",
       "name": "StakeWise V3",
       "category": "Liquid Staking",
-      "tvlRank": 60,
-      "tvl": 533719570.52206236,
+      "tvlRank": 62,
+      "tvl": 526339343.1296366,
       "chains": [
         "Ethereum",
         "xDai"
@@ -1356,94 +1407,61 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 2139,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 2147,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "jupiter-perpetual-exchange",
       "name": "Jupiter Perpetual Exchange",
       "category": "Derivatives",
-      "tvlRank": 61,
-      "tvl": 519156356.41924644,
+      "tvlRank": 63,
+      "tvl": 513887763.016161,
       "chains": [
         "Solana"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1042,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1050,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "upshift",
-      "name": "Upshift",
-      "category": "Onchain Capital Allocator",
-      "tvlRank": 62,
-      "tvl": 518924538.6312735,
-      "chains": [
-        "Ethereum",
-        "Stellar",
-        "Flare",
-        "Monad",
-        "Hyperliquid L1",
-        "Avalanche",
-        "Solana",
-        "Fluent",
-        "Plasma",
-        "Base",
-        "Citrea",
-        "Binance",
-        "Mezo",
-        "Ink",
-        "Sui"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 732,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "fluid-lending",
-      "name": "Fluid Lending",
-      "category": "Lending",
-      "tvlRank": 63,
-      "tvl": 510657879.47651094,
-      "chains": [
-        "Ethereum",
-        "Arbitrum",
-        "Plasma",
-        "Sui",
-        "Base",
-        "Polygon"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 1020,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "tydro",
-      "name": "Tydro",
-      "category": "Lending",
+      "slug": "binance-staked-sol",
+      "name": "Binance Staked SOL",
+      "category": "Liquid Staking",
       "tvlRank": 64,
-      "tvl": 507825254.7607859,
+      "tvl": 497359135.93104213,
       "chains": [
-        "Ink"
+        "Solana"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 419,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 823,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "lighter-bridge",
+      "name": "Lighter Bridge",
+      "category": "Bridge",
+      "tvlRank": 65,
+      "tvl": 493597513.78781104,
+      "chains": [
+        "Ethereum",
+        "Arbitrum"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 609,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "aster-bridge",
       "name": "Aster Bridge",
       "category": "Bridge",
-      "tvlRank": 65,
-      "tvl": 506744223.03330743,
+      "tvlRank": 66,
+      "tvl": 456080963.19269365,
       "chains": [
         "Binance",
         "Ethereum",
@@ -1454,165 +1472,30 @@
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 884,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "lighter-bridge",
-      "name": "Lighter Bridge",
-      "category": "Bridge",
-      "tvlRank": 66,
-      "tvl": 485678665.89862823,
-      "chains": [
-        "Ethereum",
-        "Arbitrum"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 601,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "tornado-cash",
-      "name": "Tornado Cash",
-      "category": "Privacy",
-      "tvlRank": 67,
-      "tvl": 483457526.9901651,
-      "chains": [
-        "Ethereum",
-        "Binance",
-        "Arbitrum",
-        "xDai",
-        "Polygon",
-        "Avalanche",
-        "Optimism",
-        "EthereumClassic"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 2546,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "lista-liquid-staking",
-      "name": "Lista Liquid Staking",
-      "category": "Liquid Staking",
-      "tvlRank": 68,
-      "tvl": 453411076.60977805,
-      "chains": [
-        "Binance"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 1217,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 892,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "kelp",
       "name": "Kelp",
       "category": "Liquid Restaking",
-      "tvlRank": 69,
-      "tvl": 447666226.8522416,
+      "tvlRank": 67,
+      "tvl": 455763531.85616845,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1081,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "nonce-capital",
-      "name": "Nonce Capital",
-      "category": "Risk Curators",
-      "tvlRank": 70,
-      "tvl": 426580650.42895687,
-      "chains": [
-        "Ethereum",
-        "Optimism"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 431,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "re",
-      "name": "Re",
-      "category": "RWA",
-      "tvlRank": 71,
-      "tvl": 423914517.7355023,
-      "chains": [
-        "Ethereum",
-        "Base",
-        "Arbitrum",
-        "Avalanche"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 370,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "rocketswap-anubis-v2",
-      "name": "RocketSwap Anubis V2",
-      "category": "Dexs",
-      "tvlRank": 72,
-      "tvl": 423431034.45765096,
-      "chains": [
-        "Anubis"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": true,
-      "historyDays": 159,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "liquid-collective",
-      "name": "Liquid Collective",
-      "category": "Liquid Staking",
-      "tvlRank": 73,
-      "tvl": 400202555.1187147,
-      "chains": [
-        "Ethereum"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 1284,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "defi-saver-asset-management",
-      "name": "Defi Saver Asset Management",
-      "category": "CDP Manager",
-      "tvlRank": 74,
-      "tvl": 374477019.8117305,
-      "chains": [
-        "Ethereum",
-        "Arbitrum",
-        "Optimism",
-        "Base"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 2173,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1089,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "merlins-seal",
       "name": "Merlins Seal",
       "category": "Bridge",
-      "tvlRank": 75,
-      "tvl": 369800819.8919398,
+      "tvlRank": 68,
+      "tvl": 441845947.28879297,
       "chains": [
         "Bitcoin",
         "Ethereum",
@@ -1622,30 +1505,116 @@
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 1031,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1039,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "robinhood-chain-bridge",
-      "name": "Robinhood Chain Bridge",
-      "category": "Canonical Bridge",
-      "tvlRank": 76,
-      "tvl": 362826476.5542154,
+      "slug": "rocketswap-anubis-v2",
+      "name": "RocketSwap Anubis V2",
+      "category": "Dexs",
+      "tvlRank": 69,
+      "tvl": 439268151.2425044,
       "chains": [
-        "Ethereum"
+        "Anubis"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 153,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 167,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "nonce-capital",
+      "name": "Nonce Capital",
+      "category": "Risk Curators",
+      "tvlRank": 70,
+      "tvl": 433470279.7598623,
+      "chains": [
+        "Ethereum",
+        "Optimism"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 439,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "lista-liquid-staking",
+      "name": "Lista Liquid Staking",
+      "category": "Liquid Staking",
+      "tvlRank": 71,
+      "tvl": 428952474.65810025,
+      "chains": [
+        "Binance"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 1225,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "tornado-cash",
+      "name": "Tornado Cash",
+      "category": "Privacy",
+      "tvlRank": 72,
+      "tvl": 418099361.967869,
+      "chains": [
+        "Ethereum",
+        "Binance",
+        "Arbitrum",
+        "xDai",
+        "Avalanche",
+        "Polygon",
+        "EthereumClassic",
+        "Optimism"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 2554,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "defi-saver-asset-management",
+      "name": "Defi Saver Asset Management",
+      "category": "CDP Manager",
+      "tvlRank": 73,
+      "tvl": 413124561.4688238,
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Optimism",
+        "Base"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 2181,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "liquid-collective",
+      "name": "Liquid Collective",
+      "category": "Liquid Staking",
+      "tvlRank": 74,
+      "tvl": 407560010.08442974,
+      "chains": [
+        "Ethereum"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 1292,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "huma",
       "name": "Huma",
       "category": "RWA",
-      "tvlRank": 77,
-      "tvl": 352091460.9881602,
+      "tvlRank": 75,
+      "tvl": 372032961.9905059,
       "chains": [
         "Solana",
         "Ethereum",
@@ -1655,30 +1624,61 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 193,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 201,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "robinhood-chain-bridge",
+      "name": "Robinhood Chain Bridge",
+      "category": "Canonical Bridge",
+      "tvlRank": 76,
+      "tvl": 357315564.4309584,
+      "chains": [
+        "Ethereum"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 161,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "ethena-usdtb",
+      "name": "Ethena USDtb",
+      "category": "RWA",
+      "tvlRank": 77,
+      "tvl": 350565792.6219661,
+      "chains": [
+        "Ethereum",
+        "Solana"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 728,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "meth-protocol",
       "name": "mETH Protocol",
       "category": "Liquid Staking",
       "tvlRank": 78,
-      "tvl": 331543110.4428771,
+      "tvl": 337810432.3904388,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 1098,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1106,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "convex-finance",
       "name": "Convex Finance",
       "category": "Yield",
       "tvlRank": 79,
-      "tvl": 321571481.69823563,
+      "tvl": 313390464.8541185,
       "chains": [
         "Ethereum",
         "Fraxtal",
@@ -1688,90 +1688,30 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 2029,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "ethena-usdtb",
-      "name": "Ethena USDtb",
-      "category": "RWA",
-      "tvlRank": 80,
-      "tvl": 317919844.62378097,
-      "chains": [
-        "Ethereum"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 720,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "polymarket-international",
-      "name": "Polymarket International",
-      "category": "Prediction Market",
-      "tvlRank": 81,
-      "tvl": 308208587.6722154,
-      "chains": [
-        "Polygon"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": true,
-      "historyDays": 1867,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "coinbase-wrapped-staked-eth",
-      "name": "Coinbase Wrapped Staked ETH",
-      "category": "Liquid Staking",
-      "tvlRank": 82,
-      "tvl": 299257069.8970809,
-      "chains": [
-        "Ethereum"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 1159,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 2037,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "function-fbtc",
       "name": "Function FBTC",
       "category": "Bridge",
-      "tvlRank": 83,
-      "tvl": 298461164.5039213,
+      "tvlRank": 80,
+      "tvl": 306406346.63634473,
       "chains": [
         "Bitcoin"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 853,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "nexus-btc",
-      "name": "Nexus BTC",
-      "category": "Bridge",
-      "tvlRank": 84,
-      "tvl": 296627580.7932247,
-      "chains": [
-        "Bitcoin"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 733,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 861,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "etherfi-borrowing-market",
       "name": "EtherFi Borrowing Market",
       "category": "Lending",
-      "tvlRank": 85,
-      "tvl": 291710729.7166436,
+      "tvlRank": 81,
+      "tvl": 297953340.66963404,
       "chains": [
         "Optimism",
         "Scroll"
@@ -1779,75 +1719,110 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 524,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "jupiter-staked-sol",
-      "name": "Jupiter Staked SOL",
-      "category": "Liquid Staking",
-      "tvlRank": 86,
-      "tvl": 291687426.9031455,
-      "chains": [
-        "Solana"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 842,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "m0",
-      "name": "M0",
-      "category": "Stablecoin Issuer",
-      "tvlRank": 87,
-      "tvl": 290569966.28884506,
-      "chains": [
-        "Ethereum"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 782,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 532,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "lorenzo-enzobtc",
       "name": "Lorenzo enzoBTC",
       "category": "Bridge",
-      "tvlRank": 88,
-      "tvl": 285628827.7537374,
+      "tvlRank": 82,
+      "tvl": 296027060.63394594,
       "chains": [
         "Bitcoin"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 768,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 776,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "polymarket-international",
+      "name": "Polymarket International",
+      "category": "Prediction Market",
+      "tvlRank": 83,
+      "tvl": 290599872.9325355,
+      "chains": [
+        "Polygon"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": true,
+      "historyDays": 1875,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "coinbase-wrapped-staked-eth",
+      "name": "Coinbase Wrapped Staked ETH",
+      "category": "Liquid Staking",
+      "tvlRank": 84,
+      "tvl": 289017050.5771844,
+      "chains": [
+        "Ethereum"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 1167,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "m0",
+      "name": "M0",
+      "category": "Stablecoin Issuer",
+      "tvlRank": 85,
+      "tvl": 288085258.05728006,
+      "chains": [
+        "Ethereum"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 790,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "galaxy-curation",
+      "name": "Galaxy Curation",
+      "category": "Risk Curators",
+      "tvlRank": 86,
+      "tvl": 283947113.30687773,
+      "chains": [
+        "Stable",
+        "Arc",
+        "Ethereum",
+        "Solana",
+        "Base",
+        "Robinhood Chain"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 251,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "mantle-bridge",
       "name": "Mantle Bridge",
       "category": "Canonical Bridge",
-      "tvlRank": 89,
-      "tvl": 282042818.7958385,
+      "tvlRank": 87,
+      "tvl": 283385091.1101507,
       "chains": [
         "Ethereum"
       ],
       "hasFeesData": false,
       "hasRevenueData": false,
       "hasVolumeData": false,
-      "historyDays": 1118,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 1126,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "solvbtc",
       "name": "SolvBTC",
       "category": "Bridge",
-      "tvlRank": 90,
-      "tvl": 269712300.7812797,
+      "tvlRank": 88,
+      "tvl": 277659202.52758336,
       "chains": [
         "Bitcoin",
         "Binance",
@@ -1865,94 +1840,51 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 933,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 941,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "lombard-lbtc",
-      "name": "Lombard LBTC",
-      "category": "Restaked BTC",
-      "tvlRank": 91,
-      "tvl": 264945486.09520164,
+      "slug": "jupiter-staked-sol",
+      "name": "Jupiter Staked SOL",
+      "category": "Liquid Staking",
+      "tvlRank": 89,
+      "tvl": 275197447.83886844,
       "chains": [
-        "Bitcoin",
-        "Ethereum"
+        "Solana"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 823,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 850,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "bittensor-dtao",
-      "name": "Bittensor dTAO",
-      "category": "Dexs",
-      "tvlRank": 92,
-      "tvl": 263746228.4990722,
+      "slug": "re",
+      "name": "Re",
+      "category": "RWA",
+      "tvlRank": 90,
+      "tvl": 270615603.59221476,
       "chains": [
-        "Bittensor"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 78,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "aave-horizon-rwa",
-      "name": "Aave Horizon RWA",
-      "category": "Lending",
-      "tvlRank": 93,
-      "tvl": 249147660.93198732,
-      "chains": [
-        "Ethereum"
-      ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
-      "hasVolumeData": false,
-      "historyDays": 400,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "hyperlend-pooled",
-      "name": "HyperLend Pooled",
-      "category": "Lending",
-      "tvlRank": 94,
-      "tvl": 234005913.24870038,
-      "chains": [
-        "Hyperliquid L1"
+        "Ethereum",
+        "Base",
+        "Arbitrum",
+        "Avalanche"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 624,
-      "lastUpdated": "2026-12-06"
-    },
-    {
-      "slug": "ether.fi-liquid",
-      "name": "ether.fi Liquid",
-      "category": "Onchain Capital Allocator",
-      "tvlRank": 95,
-      "tvl": 233862895.00438452,
-      "chains": [
-        "Ethereum"
-      ],
-      "hasFeesData": true,
-      "hasRevenueData": true,
-      "hasVolumeData": false,
-      "historyDays": 956,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 378,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "cian-yield-layer",
       "name": "CIAN Yield Layer",
       "category": "Yield Aggregator",
-      "tvlRank": 96,
-      "tvl": 229540673.47116727,
+      "tvlRank": 91,
+      "tvl": 254360352.88192892,
       "chains": [
-        "Ethereum",
         "Mantle",
+        "Ethereum",
         "Arbitrum",
         "Optimism",
         "Base",
@@ -1962,15 +1894,91 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 931,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 939,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "bittensor-dtao",
+      "name": "Bittensor dTAO",
+      "category": "Dexs",
+      "tvlRank": 92,
+      "tvl": 252350306.44602358,
+      "chains": [
+        "Bittensor"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 86,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "ether.fi-liquid",
+      "name": "ether.fi Liquid",
+      "category": "Onchain Capital Allocator",
+      "tvlRank": 93,
+      "tvl": 238049594.82333404,
+      "chains": [
+        "Ethereum"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": false,
+      "historyDays": 964,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "lombard-lbtc",
+      "name": "Lombard LBTC",
+      "category": "Restaked BTC",
+      "tvlRank": 94,
+      "tvl": 235739102.8235076,
+      "chains": [
+        "Bitcoin",
+        "Ethereum"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 831,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "sunswap-v2",
+      "name": "SUNSwap V2",
+      "category": "Dexs",
+      "tvlRank": 95,
+      "tvl": 226783653.8237047,
+      "chains": [
+        "Tron"
+      ],
+      "hasFeesData": true,
+      "hasRevenueData": true,
+      "hasVolumeData": true,
+      "historyDays": 1826,
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "slug": "aave-horizon-rwa",
+      "name": "Aave Horizon RWA",
+      "category": "Lending",
+      "tvlRank": 96,
+      "tvl": 225605812.03343233,
+      "chains": [
+        "Ethereum"
+      ],
+      "hasFeesData": false,
+      "hasRevenueData": false,
+      "hasVolumeData": false,
+      "historyDays": 408,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "etherfi-cash-liquid",
       "name": "EtherFi Cash Liquid",
       "category": "Crypto Card Issuer",
       "tvlRank": 97,
-      "tvl": 221955714.82204744,
+      "tvl": 222395666.84009254,
       "chains": [
         "Optimism",
         "Scroll"
@@ -1978,54 +1986,55 @@
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": true,
-      "historyDays": 524,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 532,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "sunswap-v2",
-      "name": "SUNSwap V2",
-      "category": "Dexs",
+      "slug": "hyperlend-pooled",
+      "name": "HyperLend Pooled",
+      "category": "Lending",
       "tvlRank": 98,
-      "tvl": 216705415.2266115,
+      "tvl": 221729382.5191785,
       "chains": [
-        "Tron"
+        "Hyperliquid L1"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
-      "hasVolumeData": true,
-      "historyDays": 1818,
-      "lastUpdated": "2026-12-06"
+      "hasVolumeData": false,
+      "historyDays": 632,
+      "lastUpdated": "2026-12-14"
     },
     {
       "slug": "pumpswap",
       "name": "PumpSwap",
       "category": "Dexs",
       "tvlRank": 99,
-      "tvl": 216278403.07997426,
+      "tvl": 205152511.19414937,
       "chains": [
         "Solana"
       ],
       "hasFeesData": true,
       "hasRevenueData": true,
       "hasVolumeData": true,
-      "historyDays": 625,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 633,
+      "lastUpdated": "2026-12-14"
     },
     {
-      "slug": "babylon-protocol",
-      "name": "Babylon Protocol",
-      "category": "Restaking",
+      "slug": "morpho-midnight",
+      "name": "Morpho Midnight",
+      "category": "Lending",
       "tvlRank": 100,
-      "tvl": 213877421.90387347,
+      "tvl": 204470265.02652928,
       "chains": [
-        "Bitcoin"
+        "Ethereum",
+        "Base"
       ],
-      "hasFeesData": false,
-      "hasRevenueData": false,
+      "hasFeesData": true,
+      "hasRevenueData": true,
       "hasVolumeData": false,
-      "historyDays": 775,
-      "lastUpdated": "2026-12-06"
+      "historyDays": 145,
+      "lastUpdated": "2026-12-14"
     }
   ],
-  "generatedAt": "2026-12-06T19:45:04.588Z"
+  "generatedAt": "2026-12-14T03:00:47.142Z"
 }
