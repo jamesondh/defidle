@@ -1,0 +1,142 @@
+{
+  "episodeId": "2026-12-14:protocol:gauntlet",
+  "dateUtc": "2026-12-14",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "gauntlet",
+    "name": "Gauntlet",
+    "category": "Risk Curators"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Risk Curators",
+        "Chains: 10+ chains",
+        "TVL spread across chains (no chain >50%)",
+        "TVL: $1B-$5B",
+        "7d change: up 1-10%"
+      ],
+      "choices": [
+        "Base Bridge",
+        "CCIP",
+        "Hyperithm",
+        "Gauntlet",
+        "Steakhouse Financial",
+        "SparkLend"
+      ],
+      "answerIndex": 3,
+      "explanation": "Gauntlet is a Risk Curators protocol deployed on 15 chains with $1.3B TVL.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": null,
+        "volatility": 0.2881250603258268
+      },
+      "difficultyScore": 0.5013125060325827
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P2_CROSSCHAIN",
+      "format": "ab",
+      "prompt": "Where does Gauntlet have higher TVL?",
+      "choices": [
+        "Base",
+        "Binance"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gauntlet has 32% more TVL on Base ($561M) compared to Binance ($380M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.3219197891829759,
+        "volatility": 0.2881250603258268
+      },
+      "difficultyScore": 0.2313125060325827
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P5_FEES_REVENUE",
+      "format": "mc4",
+      "prompt": "What percentage of Gauntlet's fees became protocol revenue over the past 7 days?",
+      "choices": [
+        "<10%",
+        "10-30%",
+        "30-60%",
+        ">60%"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gauntlet generated $672K in fees over the past 7 days, with 1.6% going to protocol revenue.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.33630527732453586,
+        "volatility": 0.2881250603258268
+      },
+      "difficultyScore": 0.3213125060325827
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P4_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Gauntlet hit its all-time high TVL?",
+      "choices": [
+        "Nov 2025",
+        "Jul 2026",
+        "Dec 2024",
+        "Oct 2025",
+        "Feb 2025",
+        "Jul 2024"
+      ],
+      "answerIndex": 3,
+      "explanation": "Gauntlet reached its all-time high TVL of $2.4B in Oct 2025.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.25,
+        "volatility": 0.2881250603258268
+      },
+      "difficultyScore": 0.5113125060325827
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P3_CONCENTRATION",
+      "format": "mc4",
+      "prompt": "What share of Gauntlet's TVL is on its top chain (Base)?",
+      "choices": [
+        "<25%",
+        "25-50%",
+        "50-75%",
+        ">75%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Base holds 42% of Gauntlet's total TVL ($561M of $1.3B).",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.3143552601482609,
+        "volatility": 0.2881250603258268
+      },
+      "difficultyScore": 0.3213125060325827
+    }
+  ],
+  "generatedAt": "2026-12-14T12:40:21.744Z"
+}
