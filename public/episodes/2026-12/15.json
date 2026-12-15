@@ -1,0 +1,140 @@
+{
+  "episodeId": "2026-12-15:chain:Tron",
+  "dateUtc": "2026-12-15",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Tron",
+    "name": "Tron"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 5",
+        "Native token: TRX",
+        "Protocols: 100-200",
+        "Active since: 2020"
+      ],
+      "choices": [
+        "Polygon",
+        "Hyperliquid L1",
+        "BSC",
+        "Ethereum",
+        "Tron",
+        "Bitcoin"
+      ],
+      "answerIndex": 4,
+      "explanation": "Tron is ranked #3 by TVL with $1B-$5B locked across 106 protocols.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.4675
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C2_CHAIN_COMPARISON",
+      "format": "ab",
+      "prompt": "Which chain has higher TVL: Tron or Ethereum?",
+      "choices": [
+        "Tron",
+        "Ethereum"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ethereum has 87.8% more TVL than Tron ($32.2B vs $3.9B).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.8779059649316379,
+        "volatility": null
+      },
+      "difficultyScore": 0.19749999999999998
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C6_TOP_DEX",
+      "format": "mc4",
+      "prompt": "Which DEX is #1 by 24h volume on Tron?",
+      "choices": [
+        "SUNSwap V2",
+        "SunSwap V4",
+        "SUNSwap V3",
+        "RedotPay Card"
+      ],
+      "answerIndex": 1,
+      "explanation": "SunSwap V4 is the top DEX on Tron with $18M in 24h volume, ahead of SUNSwap V3 ($15M), RedotPay Card ($6M), SUNSwap V2 ($2M).",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.1534412066969119,
+        "volatility": null
+      },
+      "difficultyScore": 0.40337055196370575
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Tron hit its all-time high TVL?",
+      "choices": [
+        "Nov 2021",
+        "Jan 2026",
+        "Aug 2025",
+        "Oct 2021",
+        "Dec 2024",
+        "Mar 2021"
+      ],
+      "answerIndex": 4,
+      "explanation": "Tron's historical TVL peak is based on DefiLlama data as of 2026-12-15.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.47750000000000004
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C4_GROWTH_RANKING",
+      "format": "mc4",
+      "prompt": "Which of these chains grew the most in TVL over the past 30 days?",
+      "choices": [
+        "Ink",
+        "Polygon",
+        "Tron",
+        "Hyperliquid L1"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ink had the highest 30-day TVL growth at 291.1%, outpacing Polygon (-2.3%), Hyperliquid L1 (-4.3%), Tron (-17.9%).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_10",
+        "margin": 1,
+        "volatility": null
+      },
+      "difficultyScore": 0.34750000000000003
+    }
+  ],
+  "generatedAt": "2026-12-15T18:31:58.694Z"
+}
