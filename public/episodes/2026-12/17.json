@@ -1,0 +1,138 @@
+{
+  "episodeId": "2026-12-17:chain:Pharos",
+  "dateUtc": "2026-12-17",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Pharos",
+    "name": "Pharos"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc4",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 50",
+        "Native token: PROS",
+        "Protocols: <20"
+      ],
+      "choices": [
+        "Flare",
+        "Pharos",
+        "Bitcoin",
+        "Gnosis"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pharos is ranked #21 by TVL with $100M-$500M locked across 19 protocols.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.38950000000000007
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C2_CHAIN_COMPARISON",
+      "format": "ab",
+      "prompt": "Which chain has higher TVL: Pharos or Stable?",
+      "choices": [
+        "Pharos",
+        "Stable"
+      ],
+      "answerIndex": 1,
+      "explanation": "Stable has 50.2% more TVL than Pharos ($323M vs $161M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.501774259491955,
+        "volatility": null
+      },
+      "difficultyScore": 0.2095
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C4_GROWTH_RANKING",
+      "format": "mc4",
+      "prompt": "Which of these chains grew the most in TVL over the past 30 days?",
+      "choices": [
+        "Ink",
+        "Plasma",
+        "Arc",
+        "Pharos"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ink had the highest 30-day TVL growth at 291.1%, outpacing Pharos (+44.3%), Arc (-8.1%), Plasma (-16.8%).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 1,
+        "volatility": null
+      },
+      "difficultyScore": 0.35950000000000004
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Pharos hit its all-time high TVL?",
+      "choices": [
+        "Jun 2026",
+        "Dec 2026",
+        "Nov 2026",
+        "Aug 2026",
+        "Sep 2026",
+        "Jul 2026"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pharos's historical TVL peak is based on DefiLlama data as of 2026-12-17.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.48950000000000005
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C7_CHAIN_TVL_BAND",
+      "format": "mc4",
+      "prompt": "Which TVL range fits Pharos?",
+      "choices": [
+        "<$100M",
+        "$100M-$500M",
+        "$500M-$2B",
+        "$2B-$10B",
+        ">$10B"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pharos has $161M in TVL, placing it in the $100M-$500M range among chains.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.7583595766440483,
+        "volatility": null
+      },
+      "difficultyScore": 0.29950000000000004
+    }
+  ],
+  "generatedAt": "2026-12-17T04:48:19.733Z"
+}
