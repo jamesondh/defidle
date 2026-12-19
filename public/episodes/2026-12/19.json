@@ -1,0 +1,139 @@
+{
+  "episodeId": "2026-12-19:chain:Starknet",
+  "dateUtc": "2026-12-19",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Starknet",
+    "name": "Starknet"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc4",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 50",
+        "Native token: STRK",
+        "Protocols: 50-100",
+        "TVL: <$50M",
+        "30d trend: down 1-10%"
+      ],
+      "choices": [
+        "Mixin",
+        "Cronos",
+        "dYdX",
+        "Starknet"
+      ],
+      "answerIndex": 3,
+      "explanation": "Starknet is ranked #38 by TVL with <$50M locked across 62 protocols.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.4075000000000001
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C11_TOP_PROTOCOL_TVL",
+      "format": "ab",
+      "prompt": "Which protocol has the most TVL on Starknet?",
+      "choices": [
+        "Vesu",
+        "Endur",
+        "Ekubo",
+        "Starknet BTC Staking"
+      ],
+      "answerIndex": 3,
+      "explanation": "Starknet's top protocol by TVL is based on DefiLlama data as of 2026-12-19.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.39908266789202074,
+        "volatility": null
+      },
+      "difficultyScore": 0.2275
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C6_TOP_DEX",
+      "format": "mc4",
+      "prompt": "Which DEX is #1 by 24h volume on Starknet?",
+      "choices": [
+        "Ekubo",
+        "SithSwap",
+        "Qubyt DEX",
+        "StarkDeFI"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ekubo is the top DEX on Starknet with $17M in 24h volume, ahead of SithSwap ($7K), StarkDeFI ($2K), Qubyt DEX ($2).",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.9996082337453469,
+        "volatility": null
+      },
+      "difficultyScore": 0.31750000000000006
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Starknet hit its all-time high TVL?",
+      "choices": [
+        "Feb 2025",
+        "Oct 2023",
+        "Jul 2026",
+        "May 2026",
+        "Mar 2024",
+        "Dec 2023"
+      ],
+      "answerIndex": 4,
+      "explanation": "Starknet's historical TVL peak is based on DefiLlama data as of 2026-12-19.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.5075000000000001
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C13_LAYER_TYPE",
+      "format": "ab",
+      "prompt": "Is Starknet a Layer 1 or Layer 2 blockchain?",
+      "choices": [
+        "Layer 1",
+        "Layer 2"
+      ],
+      "answerIndex": 1,
+      "explanation": "Starknet's layer 1 vs layer 2 classification is based on DefiLlama data as of 2026-12-19.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.5,
+        "volatility": null
+      },
+      "difficultyScore": 0.2275
+    }
+  ],
+  "generatedAt": "2026-12-19T04:00:35.393Z"
+}
