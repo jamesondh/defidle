@@ -1,0 +1,139 @@
+{
+  "episodeId": "2026-12-21:protocol:bittensor-dtao",
+  "dateUtc": "2026-12-21",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "bittensor-dtao",
+    "name": "Bittensor dTAO",
+    "category": "Dexs"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc4",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Dexs",
+        "Chains: single-chain",
+        "TVL: $100M-$500M",
+        "7d change: up >10%"
+      ],
+      "choices": [
+        "Jito Liquid Staking",
+        "Uniswap V3",
+        "Uniswap V2",
+        "Bittensor dTAO"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bittensor dTAO is a Dexs protocol deployed on 1 chains with $279M TVL.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": null,
+        "volatility": 0.23899031138876323
+      },
+      "difficultyScore": 0.4063990311388764
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P7_CATEGORY",
+      "format": "mc4",
+      "prompt": "What category is Bittensor dTAO?",
+      "choices": [
+        "Gamified Mining",
+        "NFT Launchpad",
+        "Stablecoin Wrapper",
+        "Dexs"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bittensor dTAO's protocol category is based on DefiLlama data as of 2026-12-21.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.5,
+        "volatility": 0.23899031138876323
+      },
+      "difficultyScore": 0.31639903113887635
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P22_CATEGORY_MARKET_SHARE",
+      "format": "mc4",
+      "prompt": "What share of Dexs TVL does Bittensor dTAO hold?",
+      "choices": [
+        "<10%",
+        "10-25%",
+        "25-50%",
+        ">50%"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bittensor dTAO holds 4% of Dexs TVL ($279M of $6.7B total).",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.5857352578696537,
+        "volatility": 0.23899031138876323
+      },
+      "difficultyScore": 0.31639903113887635
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P33_MULTI_RANKING",
+      "format": "mc4",
+      "prompt": "Rank these Dexs protocols from highest to lowest TVL.",
+      "choices": [
+        "Uniswap V2 > Bittensor dTAO > Uniswap V4",
+        "Bittensor dTAO > Uniswap V4 > Uniswap V2",
+        "Uniswap V4 > Uniswap V2 > Bittensor dTAO",
+        "Bittensor dTAO > Uniswap V2 > Uniswap V4"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bittensor dTAO's DeFi metrics is based on DefiLlama data as of 2026-12-21.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.31330919002997454,
+        "volatility": 0.23899031138876323
+      },
+      "difficultyScore": 0.41639903113887633
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P8_CHAIN_MEMBERSHIP",
+      "format": "mc4",
+      "prompt": "Which of these chains is Bittensor dTAO deployed on?",
+      "choices": [
+        "Bittensor",
+        "Arbitrum",
+        "Avalanche",
+        "Solana"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bittensor dTAO is deployed on 1 chains including Bittensor.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_100",
+        "margin": 0.4,
+        "volatility": 0.23899031138876323
+      },
+      "difficultyScore": 0.31639903113887635
+    }
+  ],
+  "generatedAt": "2026-12-21T04:11:16.438Z"
+}
