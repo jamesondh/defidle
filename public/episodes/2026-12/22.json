@@ -1,0 +1,139 @@
+{
+  "episodeId": "2026-12-22:chain:Solana",
+  "dateUtc": "2026-12-22",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Solana",
+    "name": "Solana"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 5",
+        "Native token: SOL",
+        "Most protocols by count"
+      ],
+      "choices": [
+        "BSC",
+        "Monad",
+        "Ethereum",
+        "Bitcoin",
+        "Solana",
+        "Hyperliquid L1"
+      ],
+      "answerIndex": 4,
+      "explanation": "Solana is ranked #2 by TVL with $1B-$5B locked across 504 protocols.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.4675
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C2_CHAIN_COMPARISON",
+      "format": "ab",
+      "prompt": "Which chain has higher TVL: Solana or Robinhood Chain?",
+      "choices": [
+        "Robinhood Chain",
+        "Solana"
+      ],
+      "answerIndex": 1,
+      "explanation": "Solana has 75.6% more TVL than Robinhood Chain ($4.1B vs $999M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.7558728396970542,
+        "volatility": null
+      },
+      "difficultyScore": 0.19749999999999998
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C6_TOP_DEX",
+      "format": "ab",
+      "prompt": "Which DEX is #1 by 24h volume on Solana?",
+      "choices": [
+        "PumpSwap",
+        "BisonFi",
+        "Raydium AMM",
+        "Orca DEX"
+      ],
+      "answerIndex": 2,
+      "explanation": "Raydium AMM is the top DEX on Solana with $136M in 24h volume, ahead of Orca DEX ($129M), PumpSwap ($110M), BisonFi ($103M).",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.046659573978283395,
+        "volatility": null
+      },
+      "difficultyScore": 0.44150851122605994
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Solana hit its all-time high TVL?",
+      "choices": [
+        "Nov 2024",
+        "Sep 2025",
+        "Oct 2024",
+        "Mar 2021",
+        "Jul 2025",
+        "Mar 2024"
+      ],
+      "answerIndex": 1,
+      "explanation": "Solana's historical TVL peak is based on DefiLlama data as of 2026-12-22.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.47750000000000004
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C4_GROWTH_RANKING",
+      "format": "mc4",
+      "prompt": "Which of these chains grew the most in TVL over the past 30 days?",
+      "choices": [
+        "Solana",
+        "Ethereum",
+        "Pharos",
+        "Plasma"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pharos had the highest 30-day TVL growth at 68.8%, outpacing Plasma (-9.7%), Ethereum (-10.3%), Solana (-14.6%).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.7847737195694465,
+        "volatility": null
+      },
+      "difficultyScore": 0.34750000000000003
+    }
+  ],
+  "generatedAt": "2026-12-22T05:42:44.438Z"
+}
