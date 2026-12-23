@@ -1,0 +1,138 @@
+{
+  "episodeId": "2026-12-23:protocol:ccip",
+  "dateUtc": "2026-12-23",
+  "episodeType": "protocol",
+  "topic": {
+    "slug": "ccip",
+    "name": "CCIP",
+    "category": "Bridge"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "P1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which protocol matches these clues?",
+      "clues": [
+        "Category: Bridge",
+        "Chains: 10+ chains",
+        "TVL rank: top 25"
+      ],
+      "choices": [
+        "Function FBTC",
+        "JustLend V1",
+        "Sky Lending",
+        "EigenCloud",
+        "CCIP",
+        "TENET"
+      ],
+      "answerIndex": 4,
+      "explanation": "CCIP is a Bridge protocol deployed on 21 chains with $1.7B TVL.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": null,
+        "volatility": 0.12506525004225913
+      },
+      "difficultyScore": 0.4670065250042259
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "P2_CROSSCHAIN",
+      "format": "ab",
+      "prompt": "Where does CCIP have higher TVL?",
+      "choices": [
+        "Ethereum",
+        "Solana"
+      ],
+      "answerIndex": 0,
+      "explanation": "CCIP has 75% more TVL on Ethereum ($1.3B) compared to Solana ($317M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.751750417537641,
+        "volatility": 0.12506525004225913
+      },
+      "difficultyScore": 0.1970065250042259
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "P20_ATH_DISTANCE",
+      "format": "mc4",
+      "prompt": "How far is CCIP's current TVL from its all-time high?",
+      "choices": [
+        "<25% below ATH",
+        "25-50% below ATH",
+        "50-75% below ATH",
+        ">75% below ATH"
+      ],
+      "answerIndex": 0,
+      "explanation": "CCIP is currently 17% below its all-time high TVL of $2.1B, now at $1.7B.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.32232868093095446,
+        "volatility": 0.12506525004225913
+      },
+      "difficultyScore": 0.3470065250042259
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "P33_MULTI_RANKING",
+      "format": "mc4",
+      "prompt": "Rank these Bridge protocols from highest to lowest TVL.",
+      "choices": [
+        "LayerZero V2 > TENET > CCIP",
+        "LayerZero V2 > CCIP > TENET",
+        "TENET > LayerZero V2 > CCIP",
+        "CCIP > LayerZero V2 > TENET"
+      ],
+      "answerIndex": 0,
+      "explanation": "CCIP's DeFi metrics is based on DefiLlama data as of 2026-12-23.",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.4516053239318224,
+        "volatility": 0.12506525004225913
+      },
+      "difficultyScore": 0.38700652500422594
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "P22_CATEGORY_MARKET_SHARE",
+      "format": "mc4",
+      "prompt": "What share of Bridge TVL does CCIP hold?",
+      "choices": [
+        "<10%",
+        "10-25%",
+        "25-50%",
+        ">50%"
+      ],
+      "answerIndex": 0,
+      "explanation": "CCIP holds 5% of Bridge TVL ($1.7B of $31.8B total).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.46187023289589335,
+        "volatility": 0.12506525004225913
+      },
+      "difficultyScore": 0.2870065250042259
+    }
+  ],
+  "generatedAt": "2026-12-23T04:56:08.988Z"
+}
