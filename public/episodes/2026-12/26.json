@@ -1,0 +1,139 @@
+{
+  "episodeId": "2026-12-26:chain:Arc",
+  "dateUtc": "2026-12-26",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Arc",
+    "name": "Arc"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 20",
+        "Protocols: 50-100"
+      ],
+      "choices": [
+        "Arc",
+        "Ink",
+        "OP Mainnet",
+        "Sui",
+        "BSC",
+        "Solana"
+      ],
+      "answerIndex": 0,
+      "explanation": "Arc is ranked #12 by TVL with $500M-$1B locked across 86 protocols.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.47950000000000004
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C2_CHAIN_COMPARISON",
+      "format": "tf",
+      "prompt": "Arc has higher TVL than Monad.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answerIndex": 1,
+      "answerValue": false,
+      "explanation": "Monad has 10.5% more TVL than Arc ($637M vs $571M).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "tf",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.10460042170886656,
+        "volatility": null
+      },
+      "difficultyScore": 0.2939794939493601
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C4_GROWTH_RANKING",
+      "format": "mc4",
+      "prompt": "Which of these chains grew the most in TVL over the past 30 days?",
+      "choices": [
+        "Arc",
+        "Starknet",
+        "Pharos",
+        "Hyperliquid L1"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pharos had the highest 30-day TVL growth at 68.8%, outpacing Hyperliquid L1 (-0.4%), Starknet (-1.5%), Arc (-4.9%).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.6913153395468914,
+        "volatility": null
+      },
+      "difficultyScore": 0.35950000000000004
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Arc hit its all-time high TVL?",
+      "choices": [
+        "May 2026",
+        "Sep 2026",
+        "Dec 2026",
+        "Apr 2026",
+        "Nov 2026",
+        "Aug 2026"
+      ],
+      "answerIndex": 4,
+      "explanation": "Arc's historical TVL peak is based on DefiLlama data as of 2026-12-26.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.48950000000000005
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C6_TOP_DEX",
+      "format": "mc4",
+      "prompt": "Which DEX is #1 by 24h volume on Arc?",
+      "choices": [
+        "Uniswap V4",
+        "Uniswap V3",
+        "Topaz CL",
+        "Aero Slipstream"
+      ],
+      "answerIndex": 1,
+      "explanation": "Uniswap V3 is the top DEX on Arc with $13M in 24h volume, ahead of Aero Slipstream ($2M), Uniswap V4 ($771K), Topaz CL ($28K).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_25",
+        "margin": 0.8572685131774296,
+        "volatility": null
+      },
+      "difficultyScore": 0.29950000000000004
+    }
+  ],
+  "generatedAt": "2026-12-26T04:45:57.757Z"
+}
