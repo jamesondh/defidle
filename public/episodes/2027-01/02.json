@@ -1,0 +1,139 @@
+{
+  "episodeId": "2027-01-02:chain:Arbitrum",
+  "dateUtc": "2027-01-02",
+  "episodeType": "chain",
+  "topic": {
+    "slug": "Arbitrum",
+    "name": "Arbitrum"
+  },
+  "questions": [
+    {
+      "qid": "q1",
+      "slot": "A",
+      "templateId": "C1_FINGERPRINT",
+      "format": "mc6",
+      "prompt": "Which chain matches these clues?",
+      "clues": [
+        "TVL rank: top 10",
+        "Native token: ARB",
+        "Most protocols by count"
+      ],
+      "choices": [
+        "Avalanche",
+        "Tron",
+        "Sui",
+        "Arbitrum",
+        "Monad",
+        "Bitcoin"
+      ],
+      "answerIndex": 3,
+      "explanation": "Arbitrum is ranked #7 by TVL with $1B-$5B locked across 1071 protocols.",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": null,
+        "volatility": null
+      },
+      "difficultyScore": 0.4675
+    },
+    {
+      "qid": "q2",
+      "slot": "B",
+      "templateId": "C2_CHAIN_COMPARISON",
+      "format": "ab",
+      "prompt": "Which chain has higher TVL: Arbitrum or Hyperliquid L1?",
+      "choices": [
+        "Hyperliquid L1",
+        "Arbitrum"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hyperliquid L1 has 52.9% more TVL than Arbitrum ($2.4B vs $1.1B).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "ab",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.5285114258813384,
+        "volatility": null
+      },
+      "difficultyScore": 0.19749999999999998
+    },
+    {
+      "qid": "q3",
+      "slot": "C",
+      "templateId": "C6_TOP_DEX",
+      "format": "mc4",
+      "prompt": "Which DEX is #1 by 24h volume on Arbitrum?",
+      "choices": [
+        "Uniswap V3",
+        "Uniswap V4",
+        "Aero Slipstream",
+        "Metric V1"
+      ],
+      "answerIndex": 0,
+      "explanation": "Uniswap V3 is the top DEX on Arbitrum with $40M in 24h volume, ahead of Uniswap V4 ($35M), Metric V1 ($35M), Aero Slipstream ($14M).",
+      "difficulty": "hard",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.10678299297578996,
+        "volatility": null
+      },
+      "difficultyScore": 0.45936040842905207
+    },
+    {
+      "qid": "q4",
+      "slot": "D",
+      "templateId": "C3_ATH_TIMING",
+      "format": "mc6",
+      "prompt": "In what month did Arbitrum hit its all-time high TVL?",
+      "choices": [
+        "May 2026",
+        "Nov 2023",
+        "Jun 2021",
+        "Nov 2024",
+        "Oct 2025",
+        "Jul 2022"
+      ],
+      "answerIndex": 4,
+      "explanation": "Arbitrum's historical TVL peak is based on DefiLlama data as of 2027-01-02.",
+      "difficulty": "medium",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc6",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.25,
+        "volatility": null
+      },
+      "difficultyScore": 0.47750000000000004
+    },
+    {
+      "qid": "q5",
+      "slot": "E",
+      "templateId": "C4_GROWTH_RANKING",
+      "format": "mc4",
+      "prompt": "Which of these chains grew the most in TVL over the past 30 days?",
+      "choices": [
+        "X Layer",
+        "Arbitrum",
+        "Algorand",
+        "Stellar"
+      ],
+      "answerIndex": 0,
+      "explanation": "X Layer had the highest 30-day TVL growth at 54.4%, outpacing Algorand (+21.2%), Stellar (-3.2%), Arbitrum (-9.0%).",
+      "difficulty": "easy",
+      "llmFallback": true,
+      "signals": {
+        "format": "mc4",
+        "familiarityRankBucket": "top_10",
+        "margin": 0.332131242544896,
+        "volatility": null
+      },
+      "difficultyScore": 0.34750000000000003
+    }
+  ],
+  "generatedAt": "2027-01-02T04:59:26.763Z"
+}
